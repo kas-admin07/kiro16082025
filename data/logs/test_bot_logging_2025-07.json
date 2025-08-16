@@ -1,0 +1,88 @@
+[
+  {
+    "timestamp": "2025-07-19T02:46:45.345Z",
+    "eventType": "message",
+    "data": {
+      "userId": 12345,
+      "messageText": "Привет, бот!",
+      "messageType": "text"
+    },
+    "botId": "test_bot_logging"
+  },
+  {
+    "timestamp": "2025-07-19T02:46:45.372Z",
+    "eventType": "message",
+    "data": {
+      "userId": 12346,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "test_bot_logging"
+  },
+  {
+    "timestamp": "2025-07-19T02:46:45.383Z",
+    "eventType": "message",
+    "data": {
+      "userId": 12345,
+      "messageType": "photo"
+    },
+    "botId": "test_bot_logging"
+  },
+  {
+    "timestamp": "2025-07-19T02:46:45.392Z",
+    "eventType": "command",
+    "data": {
+      "userId": 12345,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "test_bot_logging"
+  },
+  {
+    "timestamp": "2025-07-19T02:46:45.408Z",
+    "eventType": "command",
+    "data": {
+      "userId": 12346,
+      "command": "/help",
+      "args": [
+        "info"
+      ]
+    },
+    "botId": "test_bot_logging"
+  },
+  {
+    "timestamp": "2025-07-19T02:46:45.425Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Добро пожаловать!",
+      "chatId": -123456789,
+      "userId": 12345
+    },
+    "botId": "test_bot_logging"
+  },
+  {
+    "timestamp": "2025-07-19T02:46:45.434Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "delete_message",
+      "messageId": 123,
+      "chatId": -123456789,
+      "userId": 12346
+    },
+    "botId": "test_bot_logging"
+  },
+  {
+    "timestamp": "2025-07-19T02:46:45.443Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at testLoggingSystem (C:\\Users\\пользователь\\Documents\\kiro\\test_logging_system.js:41:27)\n    at async runTests (C:\\Users\\пользователь\\Documents\\kiro\\test_logging_system.js:140:5)",
+      "context": {
+        "context": "test",
+        "userId": 12345
+      }
+    },
+    "botId": "test_bot_logging"
+  }
+]

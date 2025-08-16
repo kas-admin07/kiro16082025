@@ -1,0 +1,333 @@
+/* Стили для компонента статуса миграции */
+
+.migrationIndicator {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #3b82f6;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  animation: slideDown 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.migrationSpinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.migrationError {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ef4444;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(239, 68, 68, 0.3);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  animation: slideDown 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  max-width: 90vw;
+}
+
+.migrationSuccess {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #10b981;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(16, 185, 129, 0.3);
+  z-index: 2000;
+  font-size: 14px;
+  font-weight: 500;
+  animation: slideDown 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  max-width: 90vw;
+  min-width: 400px;
+}
+
+.successHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.statsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.statsSummary {
+  font-weight: 600;
+  font-size: 15px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.statsDetails {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 8px;
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  padding: 4px 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  backdrop-filter: blur(4px);
+}
+
+.statIcon {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.resetButton,
+.hideButton {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(4px);
+}
+
+.resetButton:hover,
+.hideButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-1px);
+}
+
+.hideButton {
+  min-width: 32px;
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Анимации */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0) scale(1);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .migrationIndicator,
+  .migrationError,
+  .migrationSuccess {
+    left: 16px;
+    right: 16px;
+    transform: none;
+    max-width: none;
+    min-width: auto;
+    font-size: 13px;
+    padding: 14px 20px;
+  }
+
+  .statsDetails {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .statItem {
+    font-size: 12px;
+    padding: 3px 6px;
+  }
+
+  .statIcon {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .migrationIndicator,
+  .migrationError,
+  .migrationSuccess {
+    left: 8px;
+    right: 8px;
+    font-size: 12px;
+    padding: 12px 16px;
+  }
+
+  .migrationSpinner {
+    width: 16px;
+    height: 16px;
+  }
+
+  .successHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .hideButton {
+    align-self: flex-end;
+    margin-top: -24px;
+  }
+
+  .statItem {
+    font-size: 11px;
+  }
+
+  .resetButton,
+  .hideButton {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+}
+
+/* Темная тема */
+@media (prefers-color-scheme: dark) {
+  .migrationIndicator {
+    background: #1e40af;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .migrationError {
+    background: #dc2626;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .migrationSuccess {
+    background: #059669;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* Анимация появления статистики */
+.statsContainer {
+  animation: expandStats 0.3s ease 0.2s both;
+}
+
+@keyframes expandStats {
+  from {
+    opacity: 0;
+    max-height: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    max-height: 200px;
+    transform: translateY(0);
+  }
+}
+
+/* Hover эффекты */
+.migrationSuccess:hover {
+  transform: translateX(-50%) translateY(-2px);
+  box-shadow: 0 12px 40px rgba(16, 185, 129, 0.4);
+}
+
+.migrationError:hover {
+  transform: translateX(-50%) translateY(-2px);
+  box-shadow: 0 12px 40px rgba(239, 68, 68, 0.4);
+}
+
+/* Пульсация для индикатора загрузки */
+.migrationIndicator {
+  animation: slideDown 0.4s cubic-bezier(0.4, 0, 0.2, 1), pulse 2s ease-in-out infinite 1s;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3);
+  }
+  50% {
+    box-shadow: 0 8px 32px rgba(59, 130, 246, 0.5);
+  }
+}
+
+/* Улучшенная типографика */
+.migrationIndicator,
+.migrationError,
+.migrationSuccess {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+}
+
+.statsSummary {
+  letter-spacing: -0.02em;
+}
+
+/* Accessibility */
+.resetButton:focus,
+.hideButton:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .migrationIndicator,
+  .migrationError,
+  .migrationSuccess {
+    animation: none;
+  }
+  
+  .migrationSpinner {
+    animation: none;
+  }
+  
+  .statsContainer {
+    animation: none;
+  }
+  
+  .resetButton:hover,
+  .hideButton:hover {
+    transform: none;
+  }
+}

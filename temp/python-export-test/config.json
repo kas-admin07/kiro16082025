@@ -1,0 +1,42 @@
+{
+  "name": "Python Export Test Bot",
+  "description": "Тестовый бот для проверки экспорта в Python",
+  "version": "1.0.0",
+  "created": "2025-07-27T09:57:55.183Z",
+  "exported": "2025-07-27T09:57:56.553Z",
+  "python_version": "3.9",
+  "settings": {
+    "logging": true,
+    "debug": false,
+    "polling": true,
+    "webhook": false,
+    "use_asyncio": false,
+    "include_type_hints": true
+  },
+  "variables": {
+    "user_id": {
+      "type": "string",
+      "defaultValue": "0",
+      "description": "ID пользователя"
+    },
+    "message_count": {
+      "type": "number",
+      "defaultValue": "0",
+      "description": "Количество сообщений пользователя"
+    },
+    "bot_name": {
+      "type": "string",
+      "defaultValue": "Python Bot",
+      "description": "Название бота"
+    }
+  },
+  "platforms": [
+    "telegram"
+  ],
+  "features": {
+    "integrations": true,
+    "advanced_features": true,
+    "tests": false,
+    "documentation": true
+  }
+}

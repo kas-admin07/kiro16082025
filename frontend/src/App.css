@@ -1,0 +1,79 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* Global styles for React Flow */
+.react-flow__node {
+  font-family: inherit;
+}
+
+.react-flow__edge {
+  stroke-width: 2px;
+}
+
+.react-flow__edge.selected {
+  stroke: #3b82f6;
+}
+
+.react-flow__connection-line {
+  stroke: #3b82f6;
+  stroke-width: 2px;
+}
+
+.react-flow__controls {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.react-flow__minimap {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Loading spinner animation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}/* 
+Улучшенная поддержка скроллинга */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* Плавная прокрутка */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Стили для скроллбара */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Адаптивность для очень маленьких экранов */
+@media (max-width: 320px) {
+  .app {
+    font-size: 14px;
+  }
+}

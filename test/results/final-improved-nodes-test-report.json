@@ -1,0 +1,167 @@
+{
+  "timestamp": "2025-08-16T00:55:09.667Z",
+  "summary": {
+    "passed": 27,
+    "failed": 0,
+    "warnings": 2,
+    "successRate": 93.1,
+    "overallStatus": "УСПЕШНО"
+  },
+  "details": [
+    {
+      "type": "success",
+      "message": "Бот успешно загружен: 🎯 Основной тестовый бот",
+      "timestamp": "2025-08-16T00:55:09.555Z"
+    },
+    {
+      "type": "success",
+      "message": "Бот успешно загружен: Тестовый визуальный бот",
+      "timestamp": "2025-08-16T00:55:09.563Z"
+    },
+    {
+      "type": "success",
+      "message": "Бот успешно загружен: 🎯 UX Demo - Улубот",
+      "timestamp": "2025-08-16T00:55:09.577Z"
+    },
+    {
+      "type": "success",
+      "message": "Тип узла entry-point корректно категоризирован как trigger",
+      "timestamp": "2025-08-16T00:55:09.586Z"
+    },
+    {
+      "type": "success",
+      "message": "Тип узла interactive-menu корректно категоризирован как action",
+      "timestamp": "2025-08-16T00:55:09.587Z"
+    },
+    {
+      "type": "success",
+      "message": "Тип узла trigger-command корректно категоризирован как trigger",
+      "timestamp": "2025-08-16T00:55:09.588Z"
+    },
+    {
+      "type": "success",
+      "message": "Тип узла send_message корректно категоризирован как action",
+      "timestamp": "2025-08-16T00:55:09.590Z"
+    },
+    {
+      "type": "success",
+      "message": "Тип узла random_number корректно категоризирован как data",
+      "timestamp": "2025-08-16T00:55:09.592Z"
+    },
+    {
+      "type": "success",
+      "message": "Тип узла message корректно категоризирован как action",
+      "timestamp": "2025-08-16T00:55:09.593Z"
+    },
+    {
+      "type": "success",
+      "message": "NodeDataAdapter существует",
+      "timestamp": "2025-08-16T00:55:09.595Z"
+    },
+    {
+      "type": "success",
+      "message": "NodeDataAdapter содержит все необходимые методы",
+      "timestamp": "2025-08-16T00:55:09.595Z"
+    },
+    {
+      "type": "success",
+      "message": "ImprovedNode компонент существует",
+      "timestamp": "2025-08-16T00:55:09.599Z"
+    },
+    {
+      "type": "success",
+      "message": "IntegratedEditor существует",
+      "timestamp": "2025-08-16T00:55:09.608Z"
+    },
+    {
+      "type": "success",
+      "message": "IntegratedEditor интегрирован с ImprovedNode",
+      "timestamp": "2025-08-16T00:55:09.609Z"
+    },
+    {
+      "type": "warning",
+      "message": "Поддержка handles может отсутствовать",
+      "timestamp": "2025-08-16T00:55:09.609Z"
+    },
+    {
+      "type": "success",
+      "message": "PropertyModal для настроек узлов существует",
+      "timestamp": "2025-08-16T00:55:09.611Z"
+    },
+    {
+      "type": "success",
+      "message": "Drag & drop функциональность присутствует",
+      "timestamp": "2025-08-16T00:55:09.613Z"
+    },
+    {
+      "type": "success",
+      "message": "Автоматический процесс сборки настроен",
+      "timestamp": "2025-08-16T00:55:09.620Z"
+    },
+    {
+      "type": "success",
+      "message": "Уведомления о завершении сборки настроены",
+      "timestamp": "2025-08-16T00:55:09.622Z"
+    },
+    {
+      "type": "warning",
+      "message": "Порт 3002 может быть не настроен в package.json",
+      "timestamp": "2025-08-16T00:55:09.624Z"
+    },
+    {
+      "type": "success",
+      "message": "Инструкции по перезапуску сервера существуют",
+      "timestamp": "2025-08-16T00:55:09.629Z"
+    },
+    {
+      "type": "success",
+      "message": "Требование 1.1 выполнено",
+      "timestamp": "2025-08-16T00:55:09.634Z"
+    },
+    {
+      "type": "success",
+      "message": "Требование 1.2 выполнено",
+      "timestamp": "2025-08-16T00:55:09.638Z"
+    },
+    {
+      "type": "success",
+      "message": "Требование 1.3 выполнено",
+      "timestamp": "2025-08-16T00:55:09.643Z"
+    },
+    {
+      "type": "success",
+      "message": "Требование 2.1 выполнено",
+      "timestamp": "2025-08-16T00:55:09.645Z"
+    },
+    {
+      "type": "success",
+      "message": "Требование 3.1 выполнено",
+      "timestamp": "2025-08-16T00:55:09.647Z"
+    },
+    {
+      "type": "success",
+      "message": "Требование 3.2 выполнено",
+      "timestamp": "2025-08-16T00:55:09.649Z"
+    },
+    {
+      "type": "success",
+      "message": "Требование 4.1 выполнено",
+      "timestamp": "2025-08-16T00:55:09.652Z"
+    },
+    {
+      "type": "success",
+      "message": "Требование 4.2 выполнено",
+      "timestamp": "2025-08-16T00:55:09.654Z"
+    }
+  ],
+  "testInfo": {
+    "testName": "Финальное тестирование улучшенного отображения узлов",
+    "specification": "improved-nodes-display",
+    "botsTestedCount": 3,
+    "botsTestedPaths": [
+      "data/bots/bot_01_main_test_bot.json",
+      "data/bots/bot_test_visual_editor.json",
+      "data/bots/bot_ux_demo.json"
+    ]
+  }
+}

@@ -1,0 +1,395 @@
+.container {
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  background: white;
+  overflow: hidden;
+}
+
+.header {
+  padding: 16px 20px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e1e5e9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.headerActions {
+  display: flex;
+  gap: 8px;
+}
+
+.addButton,
+.addRowButton {
+  padding: 8px 16px;
+  border: 1px solid #007bff;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.addButton:hover:not(:disabled),
+.addRowButton:hover:not(:disabled) {
+  background: #0056b3;
+  border-color: #0056b3;
+}
+
+.addButton:disabled,
+.addRowButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: #6c757d;
+  border-color: #6c757d;
+}
+
+.stats {
+  padding: 12px 20px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e1e5e9;
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.valid {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.invalid {
+  color: #dc3545;
+  font-weight: 500;
+}
+
+.validation {
+  padding: 16px 20px;
+  background: #fff5f5;
+  border-bottom: 1px solid #fed7d7;
+}
+
+.error {
+  color: #e53e3e;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.error:last-child {
+  margin-bottom: 0;
+}
+
+.warning {
+  color: #d69e2e;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.warning:last-child {
+  margin-bottom: 0;
+}
+
+.keyboard {
+  padding: 20px;
+  min-height: 200px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.emptyState p {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+}
+
+.addFirstButton {
+  padding: 12px 24px;
+  border: 2px dashed #007bff;
+  background: transparent;
+  color: #007bff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.addFirstButton:hover {
+  background: #e7f3ff;
+}
+
+.row {
+  margin-bottom: 16px;
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fafbfc;
+}
+
+.row:last-child {
+  margin-bottom: 0;
+}
+
+.rowError {
+  border-color: #dc3545;
+  background: #fff5f5;
+}
+
+.rowHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.rowLabel {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.deleteRowButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  font-size: 16px;
+}
+
+.deleteRowButton:hover:not(:disabled) {
+  background: #f1f3f4;
+}
+
+.deleteRowButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.rowButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.button {
+  position: relative;
+  padding: 8px 12px;
+  border: 1px solid #007bff;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  min-width: 80px;
+  max-width: 200px;
+  transition: all 0.2s;
+  user-select: none;
+}
+
+.button:hover:not(.disabled) {
+  background: #e7f3ff;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 123, 255, 0.2);
+}
+
+.button.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.buttonError {
+  border-color: #dc3545;
+  background: #fff5f5;
+}
+
+.buttonError:hover:not(.disabled) {
+  background: #ffe6e6;
+}
+
+.buttonText {
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.buttonType {
+  font-size: 11px;
+  color: #666;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.deleteButton {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: #dc3545;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.button:hover .deleteButton:not(:disabled) {
+  opacity: 1;
+}
+
+.deleteButton:hover:not(:disabled) {
+  background: #c82333;
+}
+
+.deleteButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.addButtonToRow {
+  padding: 8px 12px;
+  border: 2px dashed #007bff;
+  background: transparent;
+  color: #007bff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  min-width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.addButtonToRow:hover {
+  background: #e7f3ff;
+  border-color: #0056b3;
+}
+
+.rowErrors {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: #fff5f5;
+  border: 1px solid #fed7d7;
+  border-radius: 4px;
+}
+
+.errorMessage {
+  color: #e53e3e;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.errorMessage:last-child {
+  margin-bottom: 0;
+}
+
+/* Drag & Drop стили */
+.button[draggable="true"] {
+  cursor: grab;
+}
+
+.button[draggable="true"]:active {
+  cursor: grabbing;
+}
+
+.row {
+  transition: background-color 0.2s;
+}
+
+.row:hover {
+  background: #f1f3f4;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+  
+  .headerActions {
+    justify-content: center;
+  }
+  
+  .stats {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .keyboard {
+    padding: 16px;
+  }
+  
+  .rowButtons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .button {
+    max-width: none;
+    text-align: center;
+  }
+  
+  .addButtonToRow {
+    align-self: center;
+    width: 60px;
+  }
+}
+
+/* Анимации */
+@keyframes buttonAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.button {
+  animation: buttonAppear 0.2s ease-out;
+}
+
+@keyframes rowAppear {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.row {
+  animation: rowAppear 0.3s ease-out;
+}

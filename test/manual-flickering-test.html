@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест исправления мигания узлов</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        
+        .test-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+        
+        .header h1 {
+            color: #1f2937;
+            margin: 0 0 10px 0;
+            font-size: 28px;
+        }
+        
+        .header p {
+            color: #6b7280;
+            margin: 0;
+            font-size: 16px;
+        }
+        
+        .status {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+        
+        .status.success {
+            background: #dcfce7;
+            color: #166534;
+        }
+        
+        .instructions {
+            background: #f0f9ff;
+            border: 2px solid #0ea5e9;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .instructions h3 {
+            color: #0c4a6e;
+            margin: 0 0 15px 0;
+            font-size: 18px;
+        }
+        
+        .instructions ol {
+            margin: 0;
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 8px;
+            color: #0c4a6e;
+        }
+        
+        .test-results {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .test-section {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        
+        .test-section h4 {
+            color: #374151;
+            margin: 0 0 15px 0;
+            font-size: 16px;
+            font-weight: 600;
+        }
+        
+        .checklist {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .checklist li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 8px;
+            background: white;
+            border-radius: 6px;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .checklist input[type="checkbox"] {
+            margin-right: 10px;
+            transform: scale(1.2);
+        }
+        
+        .checklist label {
+            color: #374151;
+            cursor: pointer;
+            flex: 1;
+        }
+        
+        .fixes-applied {
+            background: #f0fdf4;
+            border: 2px solid #22c55e;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .fixes-applied h3 {
+            color: #166534;
+            margin: 0 0 15px 0;
+            font-size: 18px;
+        }
+        
+        .fix-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 8px 12px;
+            background: white;
+            border-radius: 6px;
+            border: 1px solid #bbf7d0;
+        }
+        
+        .fix-item .icon {
+            color: #22c55e;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        .fix-item .text {
+            color: #166534;
+            font-weight: 500;
+        }
+        
+        .launch-button {
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            margin: 0 auto;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            text-align: center;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+        }
+        
+        .launch-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            color: #6b7280;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            .test-results {
+                grid-template-columns: 1fr;
+            }
+            
+            .test-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <div class="header">
+            <h1>🔧 Тест исправления мигания узлов</h1>
+            <p>Проверка стабильности рендеринга узлов на канвасе</p>
+            <div class="status success">✅ Исправления применены</div>
+        </div>
+        
+        <div class="fixes-applied">
+            <h3>🎯 Примененные исправления:</h3>
+            
+            <div class="fix-item">
+                <span class="icon">✅</span>
+                <span class="text">Унифицированы handles - все узлы имеют одинаковую структуру DOM</span>
+            </div>
+            
+            <div class="fix-item">
+                <span class="icon">✅</span>
+                <span class="text">Унифицированы CSS стили - entry-point наследует базовые свойства</span>
+            </div>
+            
+            <div class="fix-item">
+                <span class="icon">✅</span>
+                <span class="text">Устранена условная логика - стабильный путь рендеринга</span>
+            </div>
+            
+            <div class="fix-item">
+                <span class="icon">✅</span>
+                <span class="text">Стабилизирована структура - нет условных элементов DOM</span>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>📋 Инструкции по тестированию:</h3>
+            <ol>
+                <li>Нажмите кнопку "Открыть редактор" ниже</li>
+                <li>Загрузите любой тестовый бот (bot_01_main_test_bot, bot_test_visual_editor, или bot_ux_demo)</li>
+                <li>Наблюдайте за поведением узлов на канвасе</li>
+                <li>Проверьте пункты в чек-листе ниже</li>
+                <li>Все узлы должны быть стабильными без мигания</li>
+            </ol>
+        </div>
+        
+        <div class="test-results">
+            <div class="test-section">
+                <h4>🔍 Проверка стабильности узлов</h4>
+                <ul class="checklist">
+                    <li>
+                        <input type="checkbox" id="check1">
+                        <label for="check1">Узел "точка входа" не мигает</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="check2">
+                        <label for="check2">Узлы "отправить сообщение" не мигают</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="check3">
+                        <label for="check3">Узлы "интерактивное меню" не мигают</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="check4">
+                        <label for="check4">Узлы условий не мигают</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="check5">
+                        <label for="check5">Все узлы ведут себя одинаково стабильно</label>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="test-section">
+                <h4>⚡ Проверка производительности</h4>
+                <ul class="checklist">
+                    <li>
+                        <input type="checkbox" id="perf1">
+                        <label for="perf1">Канвас загружается быстро</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="perf2">
+                        <label for="perf2">Перетаскивание узлов плавное</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="perf3">
+                        <label for="perf3">Соединение узлов работает стабильно</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="perf4">
+                        <label for="perf4">Нет визуальных артефактов</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="perf5">
+                        <label for="perf5">Интерфейс отзывчивый</label>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <a href="http://localhost:3000" class="launch-button" target="_blank">
+            🚀 Открыть редактор для тестирования
+        </a>
+        
+        <div class="footer">
+            <p><strong>Ожидаемый результат:</strong> Все узлы должны быть стабильными без мигания или визуальных артефактов.</p>
+            <p>Если проблемы остались, проверьте консоль браузера на наличие ошибок.</p>
+        </div>
+    </div>
+    
+    <script>
+        // Автоматическое сохранение результатов тестирования
+        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+        
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                const checkedCount = document.querySelectorAll('input[type="checkbox"]:checked').length;
+                const totalCount = checkboxes.length;
+                const percentage = Math.round((checkedCount / totalCount) * 100);
+                
+                console.log(`Прогресс тестирования: ${checkedCount}/${totalCount} (${percentage}%)`);
+                
+                if (checkedCount === totalCount) {
+                    alert('🎉 Отлично! Все тесты пройдены. Проблема мигания узлов решена!');
+                }
+            });
+        });
+        
+        // Проверка доступности сервера
+        fetch('http://localhost:3000')
+            .then(response => {
+                if (response.ok) {
+                    console.log('✅ Сервер доступен');
+                } else {
+                    console.warn('⚠️ Сервер недоступен. Запустите: npm start');
+                }
+            })
+            .catch(error => {
+                console.warn('⚠️ Сервер недоступен. Запустите: npm start');
+                document.querySelector('.launch-button').style.opacity = '0.5';
+                document.querySelector('.launch-button').innerHTML = '⚠️ Сначала запустите сервер (npm start)';
+            });
+    </script>
+</body>
+</html>

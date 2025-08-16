@@ -1,0 +1,72 @@
+.layoutSelector {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.selectorHeader {
+  margin-bottom: 8px;
+}
+
+.selectorTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.layoutOptions {
+  display: flex;
+  gap: 6px;
+}
+
+.layoutOption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 60px;
+}
+
+.layoutOption:hover {
+  border-color: #3b82f6;
+  background: #f8fafc;
+}
+
+.layoutOption.active {
+  border-color: #3b82f6;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.layoutIcon {
+  font-size: 16px;
+}
+
+.layoutLabel {
+  font-size: 10px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .layoutOptions {
+    flex-direction: column;
+  }
+  
+  .layoutOption {
+    flex-direction: row;
+    justify-content: flex-start;
+    min-width: auto;
+  }
+}

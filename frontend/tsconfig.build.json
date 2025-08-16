@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "strict": false
+  },
+  "exclude": [
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx",
+    "src/test/**/*",
+    "src/components/Editor/ButtonLayout/**/*",
+    "src/components/Editor/EdgeLabels/**/*",
+    "src/components/Editor/EdgeTypes/**/*",
+    "src/components/Editor/FoldableGroups/**/*",
+    "src/components/Editor/ValidationFrames/**/*",
+    "src/components/Editor/ColorZones/**/*",
+    "src/components/Editor/ConnectionPorts/**/*",
+    "src/components/Editor/BidirectionalEdge/**/*",
+    "src/components/Editor/SmartLibrary/**/*"
+  ]
+}

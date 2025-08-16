@@ -1,0 +1,824 @@
+/* Упрощенный редактор без панели модулей - оптимизированный layout */
+.editor {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 1fr auto;
+  grid-template-areas: 
+    "unified-panel flow"
+    "footer footer";
+  min-height: calc(100vh - 80px);
+  max-height: calc(100vh - 80px);
+  height: calc(100vh - 80px);
+  background: #f8fafc;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  gap: 6px; /* Уменьшено с 8px для экономии места */
+  padding: 6px; /* Уменьшено с 8px для экономии места */
+  margin-bottom: 60px;
+  overflow: hidden; /* Изменено с auto для лучшего контроля */
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  /* Оптимизация для лучшего использования пространства */
+  container-type: inline-size;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* Упрощенная панель узлов (без поиска и сворачивания) */
+.unifiedPanel {
+  grid-area: unified-panel;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.05);
+  border-right: 2px solid #e2e8f0;
+}
+
+.flowContainer {
+  grid-area: flow;
+  position: relative;
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+  min-height: 400px;
+  height: auto;
+  /* Четкие границы канваса */
+  border-left: 3px solid #3b82f6;
+}
+
+/* Footer редактора */
+.editorFooter {
+  grid-area: footer;
+  height: 40px;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  border-radius: 0 0 8px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  font-size: 12px;
+  color: #64748b;
+  box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.footerLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footerRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.footerStatus {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.statusIndicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+}
+
+.statusIndicator.warning {
+  background: #f59e0b;
+}
+
+.statusIndicator.error {
+  background: #ef4444;
+}
+
+/* Визуальные индикаторы цветовых зон на канвасе */
+.colorZonesOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.colorZoneIndicator {
+  position: absolute;
+  border-radius: 8px;
+  opacity: 0.3;
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.colorZoneIndicator:hover {
+  opacity: 0.5;
+}
+
+.zoneLabel {
+  position: absolute;
+  top: -24px;
+  left: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #374151;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(4px);
+  white-space: nowrap;
+}
+
+/* Адаптивность - расширенная поддержка разных экранов */
+
+/* Большие экраны - дополнительная оптимизация */
+@media (min-width: 1400px) {
+  .editor {
+    grid-template-columns: 220px 1fr; /* Немного больше места для панели на больших экранах */
+    gap: 10px;
+    padding: 10px;
+  }
+  
+  .unifiedPanel {
+    min-width: 220px;
+  }
+}
+
+/* Средние экраны - оптимизация для ноутбуков */
+@media (max-width: 1366px) and (min-width: 1025px) {
+  .editor {
+    grid-template-columns: 180px 1fr; /* Уменьшаем панель на средних экранах */
+    gap: 6px;
+    padding: 6px;
+  }
+  
+  .unifiedPanel {
+    min-width: 180px;
+  }
+  
+  .editorFooter {
+    font-size: 11px;
+  }
+}
+
+/* Планшеты в альбомной ориентации */
+@media (max-width: 1024px) {
+  .editor {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "unified-panel"
+      "flow"
+      "footer";
+    min-height: calc(100vh - 80px);
+    max-height: calc(100vh - 80px);
+    height: calc(100vh - 80px);
+    margin-bottom: 60px;
+    gap: 4px;
+    padding: 4px;
+  }
+  
+  .unifiedPanel {
+    max-height: 180px; /* Уменьшено с 200px для экономии места */
+    overflow-y: auto;
+    border-right: none;
+    border-bottom: 2px solid #e2e8f0;
+    border-radius: 8px 8px 0 0;
+    /* Добавляем горизонтальный скролл для узлов на планшетах */
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .flowContainer {
+    min-height: calc(100vh - 300px); /* Оптимизировано для планшетов */
+    height: auto;
+    border-left: none;
+    border-top: 2px solid #3b82f6;
+    border-radius: 0 0 8px 8px;
+  }
+  
+  .editorFooter {
+    height: 36px; /* Немного меньше на планшетах */
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 768px) {
+  .editor {
+    padding: 4px;
+    gap: 4px;
+    min-height: calc(100vh - 80px);
+    max-height: calc(100vh - 80px);
+    height: calc(100vh - 80px);
+    margin-bottom: 60px;
+  }
+  
+  .unifiedPanel {
+    padding: 8px;
+    max-height: 150px;
+    overflow-y: auto;
+  }
+  
+  .flowContainer {
+    min-height: 50vh;
+    height: auto;
+  }
+  
+  .editorFooter {
+    padding: 0 8px;
+    font-size: 11px;
+  }
+  
+  .footerLeft {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .editor {
+    padding: 2px;
+    gap: 2px;
+    min-height: calc(100vh - 80px);
+    max-height: calc(100vh - 80px);
+    height: calc(100vh - 80px);
+    margin-bottom: 60px;
+  }
+  
+  .unifiedPanel {
+    padding: 6px;
+    max-height: 120px;
+    overflow-y: auto;
+  }
+  
+  .flowContainer {
+    min-height: 40vh;
+    height: auto;
+  }
+  
+  .editorFooter {
+    height: 32px;
+    padding: 0 6px;
+    font-size: 10px;
+  }
+  
+  .footerRight {
+    display: none; /* Скрыть на очень маленьких экранах */
+  }
+}
+
+/* Анимации */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.colorZonesPanel {
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.unifiedPanel {
+  animation: fadeIn 0.3s ease;
+}
+
+/* Темная тема */
+.editor[data-theme="dark"] {
+  background: #1f2937;
+  color: #f9fafb;
+  border-color: #4b5563;
+}
+
+.editor[data-theme="dark"] .unifiedPanel,
+.editor[data-theme="dark"] .flowContainer {
+  background: #374151;
+  border-color: #4b5563;
+  color: #f9fafb;
+}
+
+.editor[data-theme="dark"] .unifiedPanel {
+  border-right-color: #4b5563;
+}
+
+.editor[data-theme="dark"] .flowContainer {
+  border-left-color: #3b82f6;
+}
+
+.editor[data-theme="dark"] .editorFooter {
+  background: #1f2937;
+  border-top-color: #4b5563;
+  color: #9ca3af;
+}
+
+.editor[data-theme="dark"] .colorZonesPanel {
+  background: #374151;
+  border-color: #4b5563;
+}
+
+.editor[data-theme="dark"] :global(.react-flow__background) {
+  background-color: #1f2937;
+}
+
+/* Стили для встроенных функций */
+.contextMenu {
+  position: absolute;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 2000;
+  min-width: 200px;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.contextMenuItem {
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contextMenuItem:hover {
+  background-color: #f3f4f6;
+}
+
+.contextMenuSeparator {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 4px 0;
+}
+
+.quickColorPalette {
+  position: absolute;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1500;
+  padding: 8px;
+  display: flex;
+  gap: 4px;
+}
+
+.colorButton {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.colorButton:hover {
+  border-color: #3b82f6;
+  transform: scale(1.1);
+}
+
+.colorButton.selected {
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+}
+
+/* Улучшенные стили для узлов */
+.node {
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  min-width: 120px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.node:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.node.selected {
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+.nodeHeader {
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.nodeContent {
+  font-size: 12px;
+  color: #6b7280;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Стили для мульти-узлов */
+.multiNodeExpander {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 24px;
+  height: 24px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+}
+
+.multiNodeExpander:hover {
+  background: #1d4ed8;
+  transform: scale(1.1);
+}
+
+/* Стили для подписей стрелок */
+.edgeLabel {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+  color: #374151;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.edgeLabelInput {
+  background: #ffffff;
+  border: 2px solid #3b82f6;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+  color: #374151;
+  outline: none;
+  min-width: 100px;
+}
+
+/* Улучшенные переходы и анимации */
+.editor * {
+  transition: all 0.2s ease;
+}
+
+/* Скрытие элементов при необходимости */
+.hidden {
+  display: none !important;
+}
+
+.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* Индикаторы состояния */
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.statusBadge.active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.statusBadge.inactive {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.statusBadge.warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* Стили для индикаторов миграции */
+.migrationIndicator {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #3b82f6;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  animation: slideDown 0.3s ease;
+}
+
+.migrationSpinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.migrationError {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ef4444;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  animation: slideDown 0.3s ease;
+}
+
+.migrationSuccess {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #10b981;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  animation: slideDown 0.3s ease;
+}
+
+.resetButton,
+.hideButton {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.resetButton:hover,
+.hideButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Анимации для миграции */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Адаптивность для индикаторов миграции */
+@media (max-width: 768px) {
+  .migrationIndicator,
+  .migrationError,
+  .migrationSuccess {
+    left: 8px;
+    right: 8px;
+    transform: none;
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .migrationIndicator,
+  .migrationError,
+  .migrationSuccess {
+    font-size: 12px;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  
+  .migrationSpinner {
+    width: 14px;
+    height: 14px;
+  }
+}/* 
+Улучшенные стили для связей в упрощенном редакторе */
+
+/* Базовые стили для связей */
+.flowContainer .react-flow__edge-path {
+  stroke: #374151;
+  stroke-width: 2px;
+  fill: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Анимированная подсветка при наведении */
+.flowContainer .react-flow__edge:hover .react-flow__edge-path {
+  stroke: #059669;
+  stroke-width: 4px;
+  filter: drop-shadow(0 0 8px rgba(5, 150, 105, 0.4));
+  animation: edgePulse 1.5s ease-in-out infinite;
+}
+
+@keyframes edgePulse {
+  0%, 100% { 
+    stroke-width: 4px; 
+    filter: drop-shadow(0 0 8px rgba(5, 150, 105, 0.4));
+  }
+  50% { 
+    stroke-width: 5px; 
+    filter: drop-shadow(0 0 12px rgba(5, 150, 105, 0.6));
+  }
+}
+
+/* Улучшенные стили для выбранных связей */
+.flowContainer .react-flow__edge.selected .react-flow__edge-path {
+  stroke: #2563eb;
+  stroke-width: 4px;
+  filter: drop-shadow(0 2px 8px rgba(37, 99, 235, 0.5));
+  stroke-dasharray: none;
+}
+
+/* Стили для разных типов связей */
+.flowContainer .react-flow__edge[data-edge-type="success"] .react-flow__edge-path {
+  stroke: #10b981;
+}
+
+.flowContainer .react-flow__edge[data-edge-type="error"] .react-flow__edge-path {
+  stroke: #ef4444;
+}
+
+.flowContainer .react-flow__edge[data-edge-type="condition"] .react-flow__edge-path {
+  stroke: #f59e0b;
+  stroke-dasharray: 8,4;
+}
+
+/* Улучшенные стили для подписей связей */
+.flowContainer .react-flow__edge-text {
+  font-size: 11px;
+  font-weight: 600;
+  fill: #374151;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+  dominant-baseline: middle;
+  text-anchor: middle;
+}
+
+.flowContainer .react-flow__edge-text-bg {
+  fill: rgba(255, 255, 255, 0.95);
+  stroke: rgba(55, 65, 81, 0.1);
+  stroke-width: 1;
+  rx: 4;
+  ry: 4;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.1));
+}
+
+.flowContainer .react-flow__edge:hover .react-flow__edge-text {
+  fill: #059669;
+  font-weight: 700;
+}
+
+.flowContainer .react-flow__edge:hover .react-flow__edge-text-bg {
+  fill: rgba(240, 253, 250, 0.98);
+  stroke: rgba(5, 150, 105, 0.2);
+  stroke-width: 1.5;
+}
+
+.flowContainer .react-flow__edge.selected .react-flow__edge-text {
+  fill: #2563eb;
+  font-weight: 700;
+}
+
+.flowContainer .react-flow__edge.selected .react-flow__edge-text-bg {
+  fill: rgba(239, 246, 255, 0.98);
+  stroke: rgba(37, 99, 235, 0.3);
+  stroke-width: 1.5;
+}
+
+/* Стили для маркеров стрелок */
+.flowContainer .react-flow__edge .react-flow__arrowhead {
+  fill: currentColor;
+  transition: all 0.2s ease;
+}
+
+.flowContainer .react-flow__edge:hover .react-flow__arrowhead {
+  fill: #059669;
+  transform: scale(1.2);
+}
+
+.flowContainer .react-flow__edge.selected .react-flow__arrowhead {
+  fill: #2563eb;
+  transform: scale(1.1);
+}
+
+/* Стили для connection line (при создании связи) */
+.flowContainer .react-flow__connection-line {
+  stroke: #3b82f6;
+  stroke-width: 3px;
+  stroke-dasharray: 8,4;
+  animation: connectionLineDash 1s linear infinite;
+}
+
+@keyframes connectionLineDash {
+  0% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 12; }
+}
+
+/* Стили для handles */
+.flowContainer .react-flow__handle {
+  width: 14px;
+  height: 14px;
+  border: 3px solid #ffffff;
+  background: #6366f1;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 10;
+}
+
+.flowContainer .react-flow__handle:hover {
+  transform: scale(1.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Адаптивные стили для мобильных устройств */
+@media (max-width: 768px) {
+  .flowContainer .react-flow__edge-path {
+    stroke-width: 3px;
+  }
+  
+  .flowContainer .react-flow__edge:hover .react-flow__edge-path {
+    stroke-width: 4px;
+  }
+  
+  .flowContainer .react-flow__edge-text {
+    font-size: 12px;
+  }
+}

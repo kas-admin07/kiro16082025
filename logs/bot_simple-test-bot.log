@@ -1,0 +1,17 @@
+{"timestamp":"2025-07-26T11:16:45.618Z","level":"info","botId":"simple-test-bot","message":"Простой тестовый бот создан","context":{"botId":"simple-test-bot","nodesCount":6,"edgesCount":3,"commands":["/start","/help","/status"]}}
+{"timestamp":"2025-07-26T11:16:45.671Z","level":"info","botId":"simple-test-bot","message":"Получена команда: /start","context":{"userId":"test-user","command":"/start"}}
+{"timestamp":"2025-07-26T11:16:45.690Z","level":"info","botId":"simple-test-bot","message":"Отправлено сообщение пользователю test-user","context":{"userId":"test-user","command":"/start","triggerId":"start-trigger","actionId":"welcome-message","messageLength":184}}
+{"timestamp":"2025-07-26T11:16:45.706Z","level":"info","botId":"simple-test-bot","message":"Получена команда: /help","context":{"userId":"test-user","command":"/help"}}
+{"timestamp":"2025-07-26T11:16:45.709Z","level":"info","botId":"simple-test-bot","message":"Отправлено сообщение пользователю test-user","context":{"userId":"test-user","command":"/help","triggerId":"help-trigger","actionId":"help-message","messageLength":296}}
+{"timestamp":"2025-07-26T11:16:45.725Z","level":"info","botId":"simple-test-bot","message":"Получена команда: /status","context":{"userId":"test-user","command":"/status"}}
+{"timestamp":"2025-07-26T11:16:45.742Z","level":"info","botId":"simple-test-bot","message":"Отправлено сообщение пользователю test-user","context":{"userId":"test-user","command":"/status","triggerId":"status-trigger","actionId":"status-message","messageLength":185}}
+{"timestamp":"2025-07-26T11:16:45.807Z","level":"info","botId":"simple-test-bot","message":"Получена команда: /unknown","context":{"userId":"test-user","command":"/unknown"}}
+{"timestamp":"2025-07-26T11:16:45.833Z","level":"warn","botId":"simple-test-bot","message":"Неизвестная команда: /unknown","context":{"userId":"test-user","command":"/unknown"}}
+{"timestamp":"2025-07-26T11:16:45.892Z","level":"info","botId":"simple-test-bot","message":"Получена команда: /start","context":{"userId":"test-user","command":"/start"}}
+{"timestamp":"2025-07-26T11:16:45.895Z","level":"info","botId":"simple-test-bot","message":"Отправлено сообщение пользователю test-user","context":{"userId":"test-user","command":"/start","triggerId":"start-trigger","actionId":"welcome-message","messageLength":184}}
+{"timestamp":"2025-07-26T11:16:45.907Z","level":"info","botId":"simple-test-bot","message":"Получена команда: /help","context":{"userId":"test-user","command":"/help"}}
+{"timestamp":"2025-07-26T11:16:45.918Z","level":"info","botId":"simple-test-bot","message":"Отправлено сообщение пользователю test-user","context":{"userId":"test-user","command":"/help","triggerId":"help-trigger","actionId":"help-message","messageLength":296}}
+{"timestamp":"2025-07-26T11:16:45.925Z","level":"info","botId":"simple-test-bot","message":"Получена команда: /status","context":{"userId":"test-user","command":"/status"}}
+{"timestamp":"2025-07-26T11:16:45.940Z","level":"info","botId":"simple-test-bot","message":"Отправлено сообщение пользователю test-user","context":{"userId":"test-user","command":"/status","triggerId":"status-trigger","actionId":"status-message","messageLength":185}}
+{"timestamp":"2025-07-26T11:16:45.971Z","level":"info","botId":"simple-test-bot","message":"Получена команда: /unknown","context":{"userId":"test-user","command":"/unknown"}}
+{"timestamp":"2025-07-26T11:16:45.993Z","level":"warn","botId":"simple-test-bot","message":"Неизвестная команда: /unknown","context":{"userId":"test-user","command":"/unknown"}}

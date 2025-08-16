@@ -1,0 +1,301 @@
+{
+  "id": "01_main_test_bot",
+  "userId": 123456,
+  "name": "🎯 Основной тестовый бот",
+  "description": "Бот с реальным токеном для тестирования визуального редактора",
+  "token": "7385517445:AAEbmmBYBwnQuOo6jl-xuUOqPSb5dD2HhJI",
+  "status": "draft",
+  "messengerType": "telegram",
+  "useVisualEditor": true,
+  "configuration": {
+    "nodes": [
+      {
+        "id": "entry_point",
+        "type": "entry-point",
+        "position": {
+          "x": 157.1997314453124,
+          "y": 22
+        },
+        "config": {
+          "triggerType": "start_command",
+          "description": "Пользователь запускает бота командой /start",
+          "label": "entry-point узел",
+          "icon": "⚙️",
+          "color": "#6b7280"
+        }
+      },
+      {
+        "id": "main_menu",
+        "type": "interactive-menu",
+        "position": {
+          "x": 259.0148555849199,
+          "y": 186
+        },
+        "config": {
+          "title": "Главное меню",
+          "message": "🎯 Добро пожаловать в основной тестовый бот!\n\nВыберите действие:",
+          "parse_mode": "HTML",
+          "keyboardType": "inline",
+          "buttonsPerRow": 2,
+          "buttons": [
+            {
+              "id": "btn_help",
+              "text": "📖 Справка",
+              "type": "callback",
+              "value": "help",
+              "row": 0,
+              "column": 0
+            },
+            {
+              "id": "btn_test",
+              "text": "🧪 Тест",
+              "type": "callback",
+              "value": "test",
+              "row": 0,
+              "column": 1
+            },
+            {
+              "id": "btn_about",
+              "text": "ℹ️ О боте",
+              "type": "callback",
+              "value": "about",
+              "row": 1,
+              "column": 0
+            },
+            {
+              "id": "btn_1754475325158",
+              "text": "1",
+              "type": "callback",
+              "value": "1",
+              "row": 1,
+              "column": 1
+            }
+          ],
+          "label": "interactive-menu узел",
+          "icon": "⚙️",
+          "color": "#6b7280"
+        }
+      },
+      {
+        "id": "help_menu",
+        "type": "interactive-menu",
+        "position": {
+          "x": 700,
+          "y": 100
+        },
+        "config": {
+          "title": "Справка",
+          "message": "📋 <b>Справка по боту</b>\n\n🎯 Этот бот создан для демонстрации возможностей визуального редактора\n\n<b>Доступные функции:</b>\n• 📖 Справка - эта информация\n• 🧪 Тест - проверка работы бота\n• ℹ️ О боте - информация о системе\n\n🔄 Используйте кнопки для навигации",
+          "parse_mode": "HTML",
+          "keyboardType": "inline",
+          "buttonsPerRow": 1,
+          "buttons": [
+            {
+              "id": "btn_help_back_to_menu",
+              "text": "🔙 Главное меню",
+              "type": "callback",
+              "value": "main_menu",
+              "row": 0,
+              "column": 0
+            }
+          ],
+          "label": "interactive-menu узел",
+          "icon": "⚙️",
+          "color": "#6b7280"
+        }
+      },
+      {
+        "id": "test_menu",
+        "type": "interactive-menu",
+        "position": {
+          "x": 700,
+          "y": 250
+        },
+        "config": {
+          "title": "Результат теста",
+          "message": "✅ <b>Тест прошел успешно!</b>\n\n🎉 Визуальный редактор работает корректно\n⚡ Все системы функционируют нормально\n🔧 Бот готов к использованию\n\n🚀 Новые возможности работают отлично!",
+          "parse_mode": "HTML",
+          "keyboardType": "inline",
+          "buttonsPerRow": 2,
+          "buttons": [
+            {
+              "id": "btn_test_again",
+              "text": "🔄 Тест еще раз",
+              "type": "callback",
+              "value": "test_again",
+              "row": 0,
+              "column": 0
+            },
+            {
+              "id": "btn_test_back_to_menu",
+              "text": "🔙 Главное меню",
+              "type": "callback",
+              "value": "main_menu",
+              "row": 0,
+              "column": 1
+            }
+          ],
+          "label": "interactive-menu узел",
+          "icon": "⚙️",
+          "color": "#6b7280"
+        }
+      },
+      {
+        "id": "about_menu",
+        "type": "interactive-menu",
+        "position": {
+          "x": 700,
+          "y": 350
+        },
+        "config": {
+          "title": "О боте",
+          "message": "ℹ️ <b>О боте</b>\n\n🤖 Версия: 2.0 (UX улучшенная)\n🛠️ Создан в новом визуальном редакторе\n📅 Обновлен: январь 2025\n\n💡 Демонстрирует:\n• Точки входа\n• Интерактивные меню\n• Улучшенную навигацию\n• Современный UX",
+          "parse_mode": "HTML",
+          "keyboardType": "inline",
+          "buttonsPerRow": 2,
+          "buttons": [
+            {
+              "id": "btn_changelog",
+              "text": "📝 Изменения",
+              "type": "callback",
+              "value": "changelog",
+              "row": 0,
+              "column": 0
+            },
+            {
+              "id": "btn_about_back_to_menu",
+              "text": "🔙 Главное меню",
+              "type": "callback",
+              "value": "main_menu",
+              "row": 0,
+              "column": 1
+            }
+          ],
+          "label": "interactive-menu узел",
+          "icon": "⚙️",
+          "color": "#6b7280"
+        }
+      },
+      {
+        "id": "changelog_menu",
+        "type": "interactive-menu",
+        "position": {
+          "x": 1000,
+          "y": 350
+        },
+        "config": {
+          "title": "История изменений",
+          "message": "📝 <b>История изменений</b>\n\n<b>v2.0 (январь 2025):</b>\n✅ Интеграция ButtonEditor с InteractiveMenuNode\n✅ Создан EditorContext для обновления узлов\n✅ Улучшена навигация между меню\n✅ Добавлены динамические порты для кнопок\n\n<b>v1.0:</b>\n• Базовая функциональность\n• Простые команды",
+          "parse_mode": "HTML",
+          "keyboardType": "inline",
+          "buttonsPerRow": 1,
+          "buttons": [
+            {
+              "id": "btn_back_to_about",
+              "text": "🔙 О боте",
+              "type": "callback",
+              "value": "about",
+              "row": 0,
+              "column": 0
+            }
+          ],
+          "label": "interactive-menu узел",
+          "icon": "⚙️",
+          "color": "#6b7280"
+        }
+      }
+    ],
+    "connections": [
+      {
+        "id": "entry_to_menu",
+        "sourceNodeId": "entry_point",
+        "targetNodeId": "main_menu",
+        "sourceOutput": "output",
+        "targetInput": "input"
+      },
+      {
+        "id": "menu_to_help",
+        "sourceNodeId": "main_menu",
+        "targetNodeId": "help_menu",
+        "sourceOutput": "btn_help",
+        "targetInput": "input"
+      },
+      {
+        "id": "menu_to_test",
+        "sourceNodeId": "main_menu",
+        "targetNodeId": "test_menu",
+        "sourceOutput": "btn_test",
+        "targetInput": "input"
+      },
+      {
+        "id": "menu_to_about",
+        "sourceNodeId": "main_menu",
+        "targetNodeId": "about_menu",
+        "sourceOutput": "btn_about",
+        "targetInput": "input"
+      },
+      {
+        "id": "help_back_to_menu",
+        "sourceNodeId": "help_menu",
+        "targetNodeId": "main_menu",
+        "sourceOutput": "btn_help_back_to_menu",
+        "targetInput": "input"
+      },
+      {
+        "id": "test_back_to_menu",
+        "sourceNodeId": "test_menu",
+        "targetNodeId": "main_menu",
+        "sourceOutput": "btn_test_back_to_menu",
+        "targetInput": "input"
+      },
+      {
+        "id": "test_again",
+        "sourceNodeId": "test_menu",
+        "targetNodeId": "test_menu",
+        "sourceOutput": "btn_test_again",
+        "targetInput": "input"
+      },
+      {
+        "id": "about_back_to_menu",
+        "sourceNodeId": "about_menu",
+        "targetNodeId": "main_menu",
+        "sourceOutput": "btn_about_back_to_menu",
+        "targetInput": "input"
+      },
+      {
+        "id": "about_to_changelog",
+        "sourceNodeId": "about_menu",
+        "targetNodeId": "changelog_menu",
+        "sourceOutput": "btn_changelog",
+        "targetInput": "input"
+      },
+      {
+        "id": "changelog_back_to_about",
+        "sourceNodeId": "changelog_menu",
+        "targetNodeId": "about_menu",
+        "sourceOutput": "btn_back_to_about",
+        "targetInput": "input"
+      }
+    ],
+    "variables": {},
+    "settings": {}
+  },
+  "template": {
+    "id": "custom",
+    "category": "testing",
+    "customizations": {}
+  },
+  "stats": {
+    "messagesProcessed": 0,
+    "activeUsers": 0,
+    "lastActivity": null
+  },
+  "createdAt": "2025-01-30T12:00:00.000Z",
+  "updatedAt": "2025-08-06T10:15:39.312Z",
+  "_meta": {
+    "lastModified": "2025-01-30T12:00:00.000Z",
+    "version": 1,
+    "testBot": true,
+    "realToken": true
+  }
+}

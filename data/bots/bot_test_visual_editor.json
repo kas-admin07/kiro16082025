@@ -1,0 +1,183 @@
+{
+  "id": "test_visual_editor",
+  "name": "Тестовый визуальный бот",
+  "username": "test_visual_bot",
+  "token": "123456789:TEST_TOKEN_FOR_VISUAL_EDITOR",
+  "description": "Бот для тестирования визуального редактора",
+  "userId": 123456,
+  "status": "draft",
+  "platforms": [
+    "telegram"
+  ],
+  "configuration": {
+    "nodes": [
+      {
+        "id": "node_start",
+        "type": "trigger-command",
+        "position": {
+          "x": 100,
+          "y": 100
+        },
+        "config": {
+          "command": "/start",
+          "description": "Команда запуска бота",
+          "triggerType": "command"
+        }
+      },
+      {
+        "id": "node_welcome",
+        "type": "send_message",
+        "position": {
+          "x": 300,
+          "y": 100
+        },
+        "config": {
+          "text": "Добро пожаловать! Это бот создан в визуальном редакторе.",
+          "parse_mode": "none"
+        }
+      },
+      {
+        "id": "node_help",
+        "type": "trigger-command",
+        "position": {
+          "x": 100,
+          "y": 250
+        },
+        "config": {
+          "command": "/help",
+          "description": "Команда помощи",
+          "triggerType": "command"
+        }
+      },
+      {
+        "id": "node_help_text",
+        "type": "send_message",
+        "position": {
+          "x": 300,
+          "y": 250
+        },
+        "config": {
+          "text": "Доступные команды:\n/start - Запуск бота\n/help - Эта справка\n/random - Случайное число",
+          "parse_mode": "none"
+        }
+      },
+      {
+        "id": "node_random",
+        "type": "trigger-command",
+        "position": {
+          "x": 100,
+          "y": 400
+        },
+        "config": {
+          "command": "/random",
+          "description": "Генерация случайного числа",
+          "triggerType": "command"
+        }
+      },
+      {
+        "id": "node_random_gen",
+        "type": "random_number",
+        "position": {
+          "x": 300,
+          "y": 400
+        },
+        "config": {
+          "min": 1,
+          "max": 100,
+          "integer": true
+        }
+      },
+      {
+        "id": "node_random_msg",
+        "type": "send_message",
+        "position": {
+          "x": 500,
+          "y": 400
+        },
+        "config": {
+          "text": "Ваше случайное число: {random_value}",
+          "parse_mode": "none"
+        }
+      },
+      {
+        "id": "node_menu",
+        "type": "interactive-menu",
+        "position": {
+          "x": 100,
+          "y": 550
+        },
+        "config": {
+          "title": "Главное меню",
+          "message": "Выберите действие:",
+          "parse_mode": "HTML",
+          "buttons": [
+            {
+              "id": "btn_help",
+              "text": "Помощь",
+              "type": "callback",
+              "value": "help",
+              "row": 0,
+              "column": 0
+            },
+            {
+              "id": "btn_random",
+              "text": "Случайное число",
+              "type": "callback",
+              "value": "random",
+              "row": 0,
+              "column": 1
+            }
+          ],
+          "keyboardType": "inline",
+          "buttonsPerRow": 2
+        }
+      }
+    ],
+    "connections": [
+      {
+        "id": "conn_1",
+        "sourceNodeId": "node_start",
+        "targetNodeId": "node_welcome",
+        "sourceOutput": "output",
+        "targetInput": "input"
+      },
+      {
+        "id": "conn_2",
+        "sourceNodeId": "node_help",
+        "targetNodeId": "node_help_text",
+        "sourceOutput": "output",
+        "targetInput": "input"
+      },
+      {
+        "id": "conn_3",
+        "sourceNodeId": "node_random",
+        "targetNodeId": "node_random_gen",
+        "sourceOutput": "output",
+        "targetInput": "input"
+      },
+      {
+        "id": "conn_4",
+        "sourceNodeId": "node_random_gen",
+        "targetNodeId": "node_random_msg",
+        "sourceOutput": "output",
+        "targetInput": "input"
+      }
+    ],
+    "variables": {},
+    "settings": {},
+    "moduleData": {
+      "colorZones": [],
+      "buttonLayouts": {},
+      "edgeTypes": {
+        "conn_1": "normal",
+        "conn_2": "normal",
+        "conn_3": "normal",
+        "conn_4": "normal"
+      },
+      "multiNodeStates": {},
+      "edgeLabels": {}
+    }
+  },
+  "createdAt": "2025-07-17T16:16:53.083Z",
+  "updatedAt": "2025-08-08T10:35:02.859Z"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "timestamp": "2025-07-19T02:55:48.143Z",
+    "eventType": "message",
+    "data": {
+      "userId": 123,
+      "messageText": "Тест",
+      "messageType": "text"
+    },
+    "botId": "test_debug"
+  },
+  {
+    "timestamp": "2025-07-19T02:56:30.511Z",
+    "eventType": "message",
+    "data": {
+      "userId": 123,
+      "messageText": "Тест",
+      "messageType": "text"
+    },
+    "botId": "test_debug"
+  },
+  {
+    "timestamp": "2025-07-19T02:57:01.125Z",
+    "eventType": "message",
+    "data": {
+      "userId": 123,
+      "messageText": "Тест",
+      "messageType": "text"
+    },
+    "botId": "test_debug"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:01.756Z",
+    "eventType": "message",
+    "data": {
+      "userId": 123,
+      "messageText": "Тест",
+      "messageType": "text"
+    },
+    "botId": "test_debug"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "name": "command-handlers",
+  "version": "1.0.0",
+  "description": "Самописное решение для словарей команд с архитектурой язык → функция → команды",
+  "type": "module",
+  "main": "typescript/registry.js",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "demo": "node example.js",
+    "demo:ts": "tsx example.ts",
+    "test": "node --test",
+    "lint": "eslint typescript/**/*.ts",
+    "format": "prettier --write typescript/**/*.ts",
+    "clean": "rimraf typescript/**/*.js typescript/**/*.d.ts",
+    "dev": "tsx --watch example.ts"
+  },
+  "keywords": [
+    "commands",
+    "registry",
+    "typescript",
+    "python",
+    "architecture",
+    "modular"
+  ],
+  "author": "Kiro Development Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0",
+    "rimraf": "^5.0.5",
+    "tsx": "^4.6.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "exports": {
+    ".": {
+      "import": "./typescript/registry.js",
+      "types": "./typescript/registry.d.ts"
+    },
+    "./registry": {
+      "import": "./typescript/registry.js",
+      "types": "./typescript/registry.d.ts"
+    },
+    "./executor": {
+      "import": "./typescript/executor.js",
+      "types": "./typescript/executor.d.ts"
+    },
+    "./user": {
+      "import": "./typescript/user/index.js",
+      "types": "./typescript/user/index.d.ts"
+    }
+  },
+  "files": [
+    "typescript/**/*.js",
+    "typescript/**/*.d.ts",
+    "shared/types.json",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kiro/command-handlers.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kiro/command-handlers/issues"
+  },
+  "homepage": "https://github.com/kiro/command-handlers#readme"
+}

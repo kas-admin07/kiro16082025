@@ -1,0 +1,44 @@
+{
+  "id": "test_modern_bot",
+  "name": "Тестовый бот (новая схема)",
+  "description": "Бот с зашифрованными токенами",
+  "configuration": {
+    "tokens": {
+      "telegram": {
+        "encrypted": {
+          "encrypted": "base64_encrypted_data",
+          "iv": "base64_iv",
+          "salt": "base64_salt"
+        },
+        "platform": "telegram",
+        "isValid": true,
+        "lastValidated": "2025-08-08T12:00:00.000Z",
+        "botInfo": {
+          "id": 1234567890,
+          "username": "test_bot",
+          "firstName": "Test Bot"
+        }
+      }
+    },
+    "nodes": [
+      {
+        "id": "start",
+        "type": "start",
+        "config": {
+          "label": "Начало",
+          "platform": "telegram",
+          "tokenConfigured": true
+        }
+      }
+    ],
+    "connections": [],
+    "variables": {},
+    "settings": {}
+  },
+  "_meta": {
+    "schemaVersion": 2,
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "migratedAt": "2025-08-08T12:00:00.000Z",
+    "migrationFrom": 1
+  }
+}

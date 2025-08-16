@@ -1,0 +1,65 @@
+{
+  "timestamp": "2025-08-06T04:38:41.884Z",
+  "testResults": [
+    {
+      "nodeCount": 10,
+      "edgeCount": 15,
+      "renderTime": 6.75,
+      "memoryUsage": 13.54790941142954,
+      "fps": 46.5,
+      "issues": [],
+      "status": "excellent"
+    },
+    {
+      "nodeCount": 50,
+      "edgeCount": 75,
+      "renderTime": 13.75,
+      "memoryUsage": 40.03965730126846,
+      "fps": 32.5,
+      "issues": [],
+      "status": "excellent"
+    },
+    {
+      "nodeCount": 100,
+      "edgeCount": 150,
+      "renderTime": 22.5,
+      "memoryUsage": 89.2589084897608,
+      "fps": 15,
+      "issues": [
+        "Медленный рендеринг",
+        "Низкий FPS"
+      ],
+      "status": "good"
+    },
+    {
+      "nodeCount": 200,
+      "edgeCount": 300,
+      "renderTime": 40,
+      "memoryUsage": 163.5019859188856,
+      "fps": 10,
+      "issues": [
+        "Медленный рендеринг",
+        "Высокое потребление памяти",
+        "Низкий FPS"
+      ],
+      "status": "critical"
+    },
+    {
+      "nodeCount": 500,
+      "edgeCount": 750,
+      "renderTime": 92.5,
+      "memoryUsage": 404.9693176690018,
+      "fps": 10,
+      "issues": [
+        "Медленный рендеринг",
+        "Высокое потребление памяти",
+        "Низкий FPS"
+      ],
+      "status": "critical"
+    }
+  ],
+  "debugToolsStatus": true,
+  "optimizationsCount": 5,
+  "overallStatus": "NEEDS_WORK",
+  "recommendations": "Требуется оптимизация"
+}

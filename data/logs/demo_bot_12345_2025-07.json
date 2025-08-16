@@ -1,0 +1,4190 @@
+[
+  {
+    "timestamp": "2025-07-19T02:49:21.299Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text",
+      "timestamp": "2025-07-18T13:04:31.260Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.305Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555,
+      "timestamp": "2025-07-18T13:04:31.260Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.312Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/help",
+      "messageType": "text",
+      "timestamp": "2025-07-18T15:48:09.636Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.314Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": [],
+      "timestamp": "2025-07-18T15:48:09.636Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.318Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333,
+      "timestamp": "2025-07-18T15:48:09.636Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.322Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/settings",
+      "messageType": "text",
+      "timestamp": "2025-07-19T01:07:30.222Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.325Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": [],
+      "timestamp": "2025-07-19T01:07:30.222Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.329Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Привет!",
+      "messageType": "text",
+      "timestamp": "2025-07-18T15:23:36.835Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.332Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/menu",
+      "messageType": "text",
+      "timestamp": "2025-07-18T15:57:03.921Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.344Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/menu",
+      "args": [],
+      "timestamp": "2025-07-18T15:57:03.921Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.348Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Хорошо",
+      "messageType": "text",
+      "timestamp": "2025-07-18T18:11:08.460Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.351Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text",
+      "timestamp": "2025-07-18T11:49:20.610Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.354Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555,
+      "timestamp": "2025-07-18T11:49:20.610Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.362Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/settings",
+      "messageType": "text",
+      "timestamp": "2025-07-18T11:02:23.871Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.365Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/settings",
+      "args": [],
+      "timestamp": "2025-07-18T11:02:23.871Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.367Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/menu",
+      "messageType": "text",
+      "timestamp": "2025-07-18T08:26:21.458Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.370Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/menu",
+      "args": [],
+      "timestamp": "2025-07-18T08:26:21.458Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.377Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/settings",
+      "messageType": "text",
+      "timestamp": "2025-07-18T12:38:31.316Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.379Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/settings",
+      "args": [],
+      "timestamp": "2025-07-18T12:38:31.316Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.383Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444,
+      "timestamp": "2025-07-18T12:38:31.316Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.386Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/menu",
+      "messageType": "text",
+      "timestamp": "2025-07-18T02:56:28.269Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.395Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/menu",
+      "args": [],
+      "timestamp": "2025-07-18T02:56:28.269Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.398Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/help",
+      "messageType": "text",
+      "timestamp": "2025-07-18T18:38:23.253Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.402Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": [],
+      "timestamp": "2025-07-18T18:38:23.253Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.408Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/settings",
+      "messageType": "text",
+      "timestamp": "2025-07-18T09:02:08.878Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.411Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/settings",
+      "args": [],
+      "timestamp": "2025-07-18T09:02:08.878Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.420Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Отлично работает",
+      "messageType": "text",
+      "timestamp": "2025-07-18T17:21:25.344Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.426Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text",
+      "timestamp": "2025-07-19T01:38:17.158Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.430Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/menu",
+      "messageType": "text",
+      "timestamp": "2025-07-19T00:32:05.510Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.434Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/menu",
+      "args": [],
+      "timestamp": "2025-07-19T00:32:05.510Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.436Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555,
+      "timestamp": "2025-07-19T00:32:05.510Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.442Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Спасибо!",
+      "messageType": "text",
+      "timestamp": "2025-07-18T23:32:21.487Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.446Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text",
+      "timestamp": "2025-07-18T04:51:52.287Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.449Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Привет!",
+      "messageType": "text",
+      "timestamp": "2025-07-18T22:05:19.665Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.453Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Отлично работает",
+      "messageType": "text",
+      "timestamp": "2025-07-18T12:26:52.883Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.459Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Привет!",
+      "messageType": "text",
+      "timestamp": "2025-07-18T09:32:46.279Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.463Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/help",
+      "messageType": "text",
+      "timestamp": "2025-07-18T11:25:53.683Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.467Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": [],
+      "timestamp": "2025-07-18T11:25:53.683Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.474Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Как дела?",
+      "messageType": "text",
+      "timestamp": "2025-07-18T05:51:06.804Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.478Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/help",
+      "messageType": "text",
+      "timestamp": "2025-07-18T19:46:12.981Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.481Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/help",
+      "args": [],
+      "timestamp": "2025-07-18T19:46:12.981Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.484Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Привет!",
+      "messageType": "text",
+      "timestamp": "2025-07-18T03:09:00.323Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.495Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "context": "demo",
+      "userId": 444,
+      "timestamp": "2025-07-18T03:09:00.323Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.502Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Хорошо",
+      "messageType": "text",
+      "timestamp": "2025-07-18T20:42:25.622Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.509Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444,
+      "timestamp": "2025-07-18T20:42:25.622Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.516Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text",
+      "timestamp": "2025-07-18T20:01:49.020Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.523Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/help",
+      "messageType": "text",
+      "timestamp": "2025-07-18T11:29:36.817Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.528Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/help",
+      "args": [],
+      "timestamp": "2025-07-18T11:29:36.817Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.542Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Привет!",
+      "messageType": "text",
+      "timestamp": "2025-07-18T18:04:38.561Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.553Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Отлично работает",
+      "messageType": "text",
+      "timestamp": "2025-07-18T13:18:32.147Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.564Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text",
+      "timestamp": "2025-07-18T17:39:45.582Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.576Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Спасибо!",
+      "messageType": "text",
+      "timestamp": "2025-07-18T15:49:54.806Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.583Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333,
+      "timestamp": "2025-07-18T15:49:54.806Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.593Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/help",
+      "messageType": "text",
+      "timestamp": "2025-07-18T05:05:05.830Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.599Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/help",
+      "args": [],
+      "timestamp": "2025-07-18T05:05:05.830Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.603Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/menu",
+      "messageType": "text",
+      "timestamp": "2025-07-18T10:56:16.124Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.611Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/menu",
+      "args": [],
+      "timestamp": "2025-07-18T10:56:16.124Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.616Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111,
+      "timestamp": "2025-07-18T10:56:16.124Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.627Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/settings",
+      "messageType": "text",
+      "timestamp": "2025-07-18T13:07:43.307Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.630Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/settings",
+      "args": [],
+      "timestamp": "2025-07-18T13:07:43.307Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.635Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text",
+      "timestamp": "2025-07-18T20:06:01.468Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.643Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Хорошо",
+      "messageType": "text",
+      "timestamp": "2025-07-18T13:07:23.311Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.648Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/help",
+      "messageType": "text",
+      "timestamp": "2025-07-18T21:16:14.646Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.653Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/help",
+      "args": [],
+      "timestamp": "2025-07-18T21:16:14.646Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.660Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/settings",
+      "messageType": "text",
+      "timestamp": "2025-07-18T23:02:42.446Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.663Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/settings",
+      "args": [],
+      "timestamp": "2025-07-18T23:02:42.446Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.666Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Отлично работает",
+      "messageType": "text",
+      "timestamp": "2025-07-18T18:46:30.767Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.673Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333,
+      "timestamp": "2025-07-18T18:46:30.767Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.677Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/settings",
+      "messageType": "text",
+      "timestamp": "2025-07-18T21:17:46.780Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.680Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/settings",
+      "args": [],
+      "timestamp": "2025-07-18T21:17:46.780Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.684Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Хорошо",
+      "messageType": "text",
+      "timestamp": "2025-07-19T00:21:00.872Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.691Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555,
+      "timestamp": "2025-07-19T00:21:00.872Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.696Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Как дела?",
+      "messageType": "text",
+      "timestamp": "2025-07-18T09:28:28.730Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.702Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444,
+      "timestamp": "2025-07-18T09:28:28.730Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.712Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text",
+      "timestamp": "2025-07-18T15:56:15.262Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.716Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222,
+      "timestamp": "2025-07-18T15:56:15.262Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.719Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Хорошо",
+      "messageType": "text",
+      "timestamp": "2025-07-18T09:22:43.117Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.727Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/help",
+      "messageType": "text",
+      "timestamp": "2025-07-18T19:29:01.494Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.730Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/help",
+      "args": [],
+      "timestamp": "2025-07-18T19:29:01.494Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.734Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444,
+      "timestamp": "2025-07-18T19:29:01.494Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.741Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text",
+      "timestamp": "2025-07-18T09:50:05.255Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.744Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Отлично работает",
+      "messageType": "text",
+      "timestamp": "2025-07-19T00:25:19.305Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.748Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text",
+      "timestamp": "2025-07-18T14:32:03.839Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:21.751Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Как дела?",
+      "messageType": "text",
+      "timestamp": "2025-07-19T01:28:27.898Z"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:30:11.471Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:30:11.471Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T14:36:38.357Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T18:46:10.536Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T16:19:47.783Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:23:42.439Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:23:42.439Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:54:02.470Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T15:39:36.268Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:08:56.308Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:08:56.308Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:48:32.417Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:48:32.417Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T06:36:39.860Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T06:36:39.860Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:29:00.733Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:29:00.733Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "context": "demo",
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:29:40.572Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:29:40.572Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:12:20.967Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:12:20.967Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T22:33:25.047Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:01:43.208Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:01:43.208Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:32:54.714Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:49:57.421Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:49:57.421Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T10:04:45.312Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T10:04:45.312Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T10:04:45.312Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T01:39:23.096Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T01:39:23.096Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T10:51:02.731Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T10:51:02.731Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:00:46.491Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:00:46.491Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:41:59.968Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:41:59.968Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T15:38:27.220Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T15:38:27.220Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T17:16:31.952Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T04:43:45.158Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T04:43:45.158Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:38:46.383Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:38:46.383Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:42:28.667Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:23:48.743Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:23:48.743Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T09:45:51.483Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T09:45:51.483Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T22:15:13.505Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T07:16:29.925Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:47:41.897Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:47:41.897Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:47:41.897Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T19:27:04.064Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T19:27:04.064Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T19:27:04.064Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T18:35:04.766Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T18:35:04.766Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:14:52.144Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T15:00:35.022Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T15:00:35.022Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:42:51.776Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:42:51.776Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:42:51.776Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:57:50.818Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T18:36:51.834Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T18:36:51.834Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T21:33:14.168Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T21:33:14.168Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:30:42.574Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:05:41.578Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:05:41.578Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:05:41.578Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "context": "demo",
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:17:04.111Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:09:16.848Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:09:16.848Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:09:16.848Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:32:16.499Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:32:16.499Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:20:24.531Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:20:24.531Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:49:52.566Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:49:52.566Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "context": "demo",
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:17:21.961Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T04:17:57.244Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T04:17:57.244Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T04:17:57.244Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:22:14.278Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:22:14.278Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:22:14.278Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T21:07:24.196Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T21:07:24.196Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T19:34:35.258Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T08:01:11.709Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T08:01:11.709Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:48:03.086Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:48:03.086Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T00:48:03.086Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "context": "demo",
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:10:20.611Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:10:20.611Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T12:58:55.778Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:04:14.802Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T19:20:31.680Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T19:20:31.680Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:07.299Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:49:07.299Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T06:47:11.308Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T06:47:11.308Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T06:47:11.308Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:43:31.258Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T19:01:12.849Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T19:01:12.849Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T01:28:21.488Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T01:28:21.488Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T01:28:21.488Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T22:02:10.843Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T22:02:10.843Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T17:00:38.060Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:46:59.819Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:46:59.819Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T07:44:42.002Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T07:44:42.002Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T18:53:15.525Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T18:53:15.525Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T22:30:33.320Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T22:30:33.320Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:50:51.458Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:50:51.458Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:40:46.511Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:40:46.511Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:40:46.511Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "context": "demo",
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:52:11.376Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T10:29:34.065Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T12:55:22.700Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T12:55:22.700Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:48:13.197Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:17:26.845Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:17:26.845Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T07:58:50.146Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T07:58:50.146Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T16:47:04.654Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/menu",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T16:47:04.654Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T16:47:04.654Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:48:04.212Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T15:24:41.821Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T07:29:26.878Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T07:29:26.878Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T21:38:28.165Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T21:38:28.165Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "context": "demo",
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T14:39:04.957Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T14:39:04.957Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T14:39:04.957Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:01:00.822Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T20:01:00.822Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T14:44:17.750Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:09:40.857Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T06:24:09.411Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:52:50.151Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:52:50.151Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T05:52:50.151Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:14:42.634Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:14:42.634Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:14:42.634Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T21:02:05.772Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/start",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T21:02:05.772Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T21:02:05.772Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:28:43.584Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T03:28:43.584Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T04:54:49.961Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T04:54:49.961Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:31:43.016Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:31:43.016Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T13:31:43.016Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "context": "demo",
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T10:34:12.761Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T10:34:12.761Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T10:34:12.761Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:27:40.836Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T11:27:40.836Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:26:30.340Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:26:30.340Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:27:49.915Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "/help",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:27:49.915Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T23:14:42.473Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T01:01:07.822Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "/settings",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T01:01:07.822Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-18T17:40:13.452Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.792Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.827Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.841Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.847Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.858Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLogging (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging.js:43:31)",
+      "context": {
+        "context": "demo",
+        "userId": 333
+      }
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.864Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.876Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.885Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.893Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.904Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.911Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.921Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.927Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.935Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.942Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.950Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.958Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.966Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.974Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.980Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.990Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:42.996Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.005Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.012Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.020Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.028Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.037Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.043Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.054Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.061Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.070Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.076Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.085Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.093Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.101Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.108Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.117Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.124Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.133Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.140Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.150Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.156Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.163Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.173Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.179Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.187Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.194Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.205Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLogging (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging.js:43:31)",
+      "context": {
+        "context": "demo",
+        "userId": 333
+      }
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.212Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.225Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.236Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.242Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.252Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.259Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.270Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.276Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.285Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.291Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.301Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.307Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.316Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.325Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.339Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.346Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.357Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.371Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.383Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:52:43.395Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.160Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.211Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.236Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.255Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.268Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.277Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.290Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.306Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.325Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.491Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.638Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.700Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.766Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.840Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.852Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.870Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.888Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLogging (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging.js:43:31)",
+      "context": {
+        "context": "demo",
+        "userId": 555
+      }
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.901Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.916Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.925Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.934Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.943Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.955Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.966Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.975Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:15.987Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.008Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.021Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.034Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.042Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.054Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.066Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.076Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.101Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.111Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.124Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.138Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.149Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.159Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.174Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.185Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.194Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.208Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.223Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.236Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.248Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.257Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.270Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.281Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.291Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.302Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.310Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.322Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.334Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.342Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.354Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLogging (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging.js:43:31)",
+      "context": {
+        "context": "demo",
+        "userId": 333
+      }
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.366Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.375Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.388Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.399Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.407Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  },
+  {
+    "timestamp": "2025-07-19T02:53:16.419Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_12345"
+  }
+]

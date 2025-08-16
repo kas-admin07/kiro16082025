@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сравнение узлов: Наш редактор vs PuzzleBot</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f8fafc;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1f2937;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .section {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            color: #374151;
+            margin-bottom: 20px;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        /* Старые узлы - текущий стиль */
+        .old-node {
+            background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            min-width: 160px;
+            max-width: 220px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            cursor: pointer;
+        }
+
+        .old-node:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .old-node.trigger {
+            border-left: 4px solid #22c55e;
+        }
+
+        .old-node.action {
+            border-left: 4px solid #3b82f6;
+        }
+
+        .old-node.condition {
+            border-left: 4px solid #f59e0b;
+        }
+
+        .old-node.data {
+            border-left: 4px solid #8b5cf6;
+        }
+
+        .old-header {
+            padding: 8px 12px;
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            color: white;
+            font-weight: 600;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .old-header.action {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+        }
+
+        .old-header.condition {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+
+        .old-header.data {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+        }
+
+        .old-content {
+            padding: 10px 12px;
+        }
+
+        .old-label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 4px;
+        }
+
+        .old-subtext {
+            font-size: 11px;
+            color: #64748b;
+            line-height: 1.3;
+        }
+
+        /* Новые узлы - улучшенный стиль */
+        .new-node {
+            background: #ffffff;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            min-width: 160px;
+            max-width: 200px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: all 0.2s ease;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .new-node:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+            border-color: #d1d5db;
+        }
+
+        .new-node.trigger {
+            border-left: 4px solid #10b981;
+        }
+
+        .new-node.action {
+            border-left: 4px solid #3b82f6;
+        }
+
+        .new-node.condition {
+            border-left: 4px solid #f59e0b;
+        }
+
+        .new-node.data {
+            border-left: 4px solid #8b5cf6;
+        }
+
+        .new-header {
+            padding: 12px 16px;
+            border-bottom: 1px solid #f3f4f6;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #fafafa;
+            border-radius: 6px 6px 0 0;
+        }
+
+        .new-header.trigger {
+            background: #f0fdf4;
+        }
+
+        .new-header.action {
+            background: #eff6ff;
+        }
+
+        .new-header.condition {
+            background: #fffbeb;
+        }
+
+        .new-header.data {
+            background: #faf5ff;
+        }
+
+        .new-icon {
+            font-size: 16px;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .new-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #111827;
+            flex: 1;
+            line-height: 1.2;
+        }
+
+        .new-content {
+            padding: 12px 16px;
+        }
+
+        .new-description {
+            font-size: 11px;
+            color: #6b7280;
+            line-height: 1.4;
+        }
+
+        .content-preview {
+            margin-top: 8px;
+            padding: 8px;
+            background: #f9fafb;
+            border-radius: 4px;
+            border: 1px solid #f3f4f6;
+        }
+
+        .preview-text {
+            font-size: 11px;
+            color: #4b5563;
+            font-style: italic;
+            line-height: 1.3;
+        }
+
+        .button-preview {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-top: 8px;
+        }
+
+        .preview-button {
+            background: #e5e7eb;
+            color: #374151;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 10px;
+            font-weight: 500;
+            border: 1px solid #d1d5db;
+        }
+
+        .preview-button.primary {
+            background: #dbeafe;
+            color: #1d4ed8;
+            border-color: #bfdbfe;
+        }
+
+        /* Анализ проблем */
+        .analysis {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .analysis h2 {
+            color: #dc2626;
+            margin-bottom: 15px;
+        }
+
+        .problems {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .problem {
+            padding: 15px;
+            border-left: 4px solid #dc2626;
+            background: #fef2f2;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .problem h3 {
+            color: #991b1b;
+            margin-bottom: 8px;
+        }
+
+        .problem p {
+            color: #7f1d1d;
+            font-size: 14px;
+        }
+
+        .solution {
+            padding: 15px;
+            border-left: 4px solid #10b981;
+            background: #f0fdf4;
+            border-radius: 0 8px 8px 0;
+            margin-top: 10px;
+        }
+
+        .solution h4 {
+            color: #065f46;
+            margin-bottom: 8px;
+        }
+
+        .solution p {
+            color: #064e3b;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+            
+            .nodes-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Сравнение узлов: Наш редактор vs PuzzleBot</h1>
+        
+        <div class="comparison">
+            <!-- Текущие узлы -->
+            <div class="section">
+                <h2>❌ Наши текущие узлы</h2>
+                <div class="nodes-grid">
+                    <!-- Триггер -->
+                    <div class="old-node trigger">
+                        <div class="old-header trigger">
+                            <span>⚡</span>
+                            <span>КОМАНДА</span>
+                        </div>
+                        <div class="old-content">
+                            <div class="old-label">Команда триггер</div>
+                            <div class="old-subtext">Реагирует на команды пользователя /start, /help</div>
+                        </div>
+                    </div>
+
+                    <!-- Действие -->
+                    <div class="old-node action">
+                        <div class="old-header action">
+                            <span>💬</span>
+                            <span>СООБЩЕНИЕ</span>
+                        </div>
+                        <div class="old-content">
+                            <div class="old-label">Отправить сообщение</div>
+                            <div class="old-subtext">Отправляет текстовое сообщение пользователю с поддержкой разметки</div>
+                        </div>
+                    </div>
+
+                    <!-- Условие -->
+                    <div class="old-node condition">
+                        <div class="old-header condition">
+                            <span>🔍</span>
+                            <span>УСЛОВИЕ</span>
+                        </div>
+                        <div class="old-content">
+                            <div class="old-label">Текстовое условие</div>
+                            <div class="old-subtext">Проверяет содержимое сообщения по различным критериям</div>
+                        </div>
+                    </div>
+
+                    <!-- Данные -->
+                    <div class="old-node data">
+                        <div class="old-header data">
+                            <span>💾</span>
+                            <span>ДАННЫЕ</span>
+                        </div>
+                        <div class="old-content">
+                            <div class="old-label">Сохранить данные</div>
+                            <div class="old-subtext">Записывает данные в хранилище с указанием области видимости</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Улучшенные узлы -->
+            <div class="section">
+                <h2>✅ Улучшенные узлы</h2>
+                <div class="nodes-grid">
+                    <!-- Триггер -->
+                    <div class="new-node trigger">
+                        <div class="new-header trigger">
+                            <div class="new-icon">⚡</div>
+                            <div class="new-title">Команда</div>
+                        </div>
+                        <div class="new-content">
+                            <div class="new-description">Запуск по команде</div>
+                            <div class="content-preview">
+                                <div class="preview-text">/start</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Действие -->
+                    <div class="new-node action">
+                        <div class="new-header action">
+                            <div class="new-icon">💬</div>
+                            <div class="new-title">Сообщение</div>
+                        </div>
+                        <div class="new-content">
+                            <div class="new-description">Отправить текст</div>
+                            <div class="content-preview">
+                                <div class="preview-text">Привет! Как дела?</div>
+                                <div class="button-preview">
+                                    <div class="preview-button primary">Хорошо</div>
+                                    <div class="preview-button">Плохо</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Условие -->
+                    <div class="new-node condition">
+                        <div class="new-header condition">
+                            <div class="new-icon">🔍</div>
+                            <div class="new-title">Условие</div>
+                        </div>
+                        <div class="new-content">
+                            <div class="new-description">Проверка текста</div>
+                            <div class="content-preview">
+                                <div class="preview-text">содержит "привет"</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Данные -->
+                    <div class="new-node data">
+                        <div class="new-header data">
+                            <div class="new-icon">💾</div>
+                            <div class="new-title">Сохранить</div>
+                        </div>
+                        <div class="new-content">
+                            <div class="new-description">Записать данные</div>
+                            <div class="content-preview">
+                                <div class="preview-text">user_name = "Иван"</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Анализ проблем -->
+        <div class="analysis">
+            <h2>🔍 Анализ проблем и решения</h2>
+            <div class="problems">
+                <div>
+                    <div class="problem">
+                        <h3>1. Информационная перегрузка</h3>
+                        <p>Слишком много технических деталей в заголовках и описаниях. Пользователь теряется в информации.</p>
+                    </div>
+                    <div class="solution">
+                        <h4>Решение:</h4>
+                        <p>Краткие, понятные названия. Детали показываем только при необходимости.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="problem">
+                        <h3>2. Плохая визуальная иерархия</h3>
+                        <p>Все элементы имеют одинаковую важность. Нет фокуса на главном.</p>
+                    </div>
+                    <div class="solution">
+                        <h4>Решение:</h4>
+                        <p>Четкая иерархия: название крупно, описание мелко, превью содержимого выделено.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="problem">
+                        <h3>3. Избыточные эффекты</h3>
+                        <p>Слишком много градиентов, теней и анимаций отвлекают от содержания.</p>
+                    </div>
+                    <div class="solution">
+                        <h4>Решение:</h4>
+                        <p>Минимализм: простые цвета, тонкие тени, быстрые анимации.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="problem">
+                        <h3>4. Нет превью содержимого</h3>
+                        <p>Пользователь не видит, что настроено в узле, пока не откроет его.</p>
+                    </div>
+                    <div class="solution">
+                        <h4>Решение:</h4>
+                        <p>Показываем превью: текст сообщения, условие, кнопки - все видно сразу.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="problem">
+                        <h3>5. Технические названия</h3>
+                        <p>"Текстовое условие", "HTTP запрос" - звучит сложно для обычных пользователей.</p>
+                    </div>
+                    <div class="solution">
+                        <h4>Решение:</h4>
+                        <p>Простые названия: "Условие", "Сообщение", "Сохранить" - понятно всем.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="problem">
+                        <h3>6. Неэффективное использование пространства</h3>
+                        <p>Много пустого места, информация разбросана, сложно сканировать.</p>
+                    </div>
+                    <div class="solution">
+                        <h4>Решение:</h4>
+                        <p>Компактная компоновка, информация сгруппирована логично.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; padding: 20px; color: #6b7280;">
+            <p>💡 <strong>Вывод:</strong> Нужно упростить дизайн, сфокусироваться на содержании и показывать превью настроек прямо в узлах.</p>
+        </div>
+    </div>
+</body>
+</html>

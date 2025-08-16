@@ -1,0 +1,235 @@
+[
+  {
+    "timestamp": "2025-07-20T22:59:50.771Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T04:19:23.256Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T04:49:07.722Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T10:10:30.735Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T10:40:13.882Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T11:10:14.179Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T11:40:13.647Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T13:44:14.224Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T14:14:09.460Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T14:44:06.588Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T15:14:06.381Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T22:40:19.907Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T23:09:59.331Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-21T23:39:59.190Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T00:09:59.270Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T03:02:52.275Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T03:32:31.782Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T04:02:31.764Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T04:32:31.944Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T05:02:31.152Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T05:45:38.006Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T09:02:09.102Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T09:31:51.971Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T10:01:51.281Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-22T10:31:51.805Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-23T07:30:41.492Z",
+    "eventType": "bot_deactivated",
+    "data": {
+      "reason": "invalid_token",
+      "error": "Ошибка проверки токена: fetch failed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-28T09:49:38.807Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-29T09:06:31.670Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  },
+  {
+    "timestamp": "2025-07-29T09:36:17.165Z",
+    "eventType": "auto_restart",
+    "data": {
+      "reason": "configuration_changed"
+    },
+    "botId": "6f337a6b-211f-41d0-a454-6206a8c97192"
+  }
+]

@@ -1,0 +1,653 @@
+/* Стили для IntegratedEditor */
+.loadingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  gap: 16px;
+}
+
+.loadingContainer p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.integratedEditor {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+}
+
+.errorFallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  padding: 32px;
+  text-align: center;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  margin: 16px;
+}
+
+.errorFallback h3 {
+  color: #dc2626;
+  margin-bottom: 8px;
+}
+
+.errorFallback p {
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+.reloadButton {
+  padding: 8px 16px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.reloadButton:hover {
+  background: #b91c1c;
+}
+
+.editor {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 19px; /* Уменьшено с 13px до 10px (-23%) */
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px; /* Уменьшено с 6px 13px до 5px 10px (-20%) */
+  background: #f3f4f6;
+  color: #374151;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 9px; /* Уменьшено с 11px до 9px (-18%) */
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.backButton:hover {
+  background: #e5e7eb;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 13px; /* Уменьшено с 16px до 13px (-19%) */
+  font-weight: 600;
+  color: #111827;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.saveButton {
+  padding: 6px 13px; /* Уменьшено с 8px 16px до 6px 13px (-20%) */
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 9px; /* Уменьшено с 11px до 9px (-18%) */
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 96px;
+}
+
+.saveButton:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.saveButton:disabled {
+  cursor: not-allowed;
+}
+
+.saveButton.saving {
+  background: #ffc107;
+  color: #333;
+}
+
+.saveButton.saved {
+  background: #28a745;
+  color: white;
+}
+
+.saveButton.error {
+  background: #dc3545;
+  color: white;
+}
+
+.saveMessage {
+  margin-left: 8px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.saveMessage.saved {
+  color: #28a745;
+}
+
+.saveMessage.error {
+  color: #dc3545;
+}
+
+.helpButton {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.2s;
+}
+
+.helpButton:hover {
+  background-color: #5a6268;
+}
+
+.helpPanel {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  width: 400px;
+  height: calc(100vh - 100px);
+  z-index: 1000;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.editorContent {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  height: calc(100vh - 80px); /* Занимаем всю высоту экрана минус заголовок */
+}
+
+.flowContainer {
+  flex: 1;
+  position: relative;
+  background: #ffffff;
+  height: 100%;
+  width: 100%;
+  min-height: 600px; /* Минимальная высота для канваса */
+  min-width: 800px;  /* Минимальная ширина для канваса */
+  /* Обеспечиваем правильную работу событий мыши */
+  touch-action: none;
+  user-select: none;
+  cursor: grab; /* Показываем что канвас можно перетаскивать */
+}
+
+.flowContainer:active {
+  cursor: grabbing; /* Показываем что канвас перетаскивается */
+}
+
+/* Убеждаемся что ReactFlow получает все события мыши */
+.flowContainer .react-flow {
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  min-width: inherit;
+}
+
+/* Убеждаемся что pane (фон канваса) получает события мыши */
+.flowContainer .react-flow__pane {
+  cursor: grab;
+}
+
+.flowContainer .react-flow__pane:active {
+  cursor: grabbing;
+}
+
+/* React Flow стили */
+.flowContainer .react-flow__node {
+  font-family: inherit;
+}
+
+.flowContainer .react-flow__edge {
+  stroke: #6b7280;
+  stroke-width: 2;
+}
+
+.flowContainer .react-flow__edge.selected {
+  stroke: #3b82f6;
+}
+
+.flowContainer .react-flow__connection-line {
+  stroke: #3b82f6;
+  stroke-width: 2;
+}
+
+.flowContainer .react-flow__controls {
+  bottom: 20px;
+  left: 20px;
+}
+
+.flowContainer .react-flow__controls button {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  color: #374151;
+}
+
+.flowContainer .react-flow__controls button:hover {
+  background: #f9fafb;
+}
+
+.flowContainer .react-flow__background {
+  background: #ffffff;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .editorContent {
+    flex-direction: column;
+  }
+  
+  .flowContainer {
+    min-height: 60vh;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header {
+    padding: 10px 16px; /* Уменьшено с 12px до 10px (-17%) */
+  }
+  
+  .header h1 {
+    font-size: 14px; /* Уменьшено с 18px до 14px (-22%) */
+  }
+  
+  .backButton {
+    padding: 5px 10px; /* Уменьшено с 6px 12px до 5px 10px (-17%) */
+    font-size: 10px; /* Уменьшено с 13px до 10px (-23%) */
+  }
+  
+  .saveButton {
+    padding: 8px 16px;
+    font-size: 13px;
+    min-width: 100px;
+  }
+  
+  .flowContainer {
+    min-height: 50vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .headerLeft {
+    gap: 8px;
+  }
+  
+  .headerRight {
+    gap: 8px;
+  }
+  
+  .saveButton {
+    padding: 6px 12px;
+    font-size: 12px;
+    min-width: 80px;
+  }
+  
+  .flowContainer {
+    min-height: 40vh;
+  }
+}
+/* Панель
+ валидации */
+.validationPanel {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 350px;
+  max-height: 300px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.validationPanel h3 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.validationPanel h4 {
+  margin: 8px 0 6px 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.validationErrors h4 {
+  color: #dc2626;
+}
+
+.validationWarnings h4 {
+  color: #d97706;
+}
+
+.validationPanel ul {
+  margin: 0;
+  padding-left: 16px;
+  list-style-type: disc;
+}
+
+.validationPanel li {
+  margin: 4px 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.validationErrors li {
+  color: #dc2626;
+}
+
+.validationWarnings li {
+  color: #d97706;
+}
+
+@media (max-width: 768px) {
+  .validationPanel {
+    width: calc(100% - 40px);
+    right: 20px;
+    left: 20px;
+    bottom: 10px;
+  }
+}
+/* React F
+low Handles стили */
+.flowContainer .react-flow__handle {
+  width: 14px;
+  height: 14px;
+  border: 3px solid #ffffff;
+  background: #6366f1;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 10;
+}
+
+.flowContainer .react-flow__handle-top,
+.flowContainer .react-flow__handle-bottom {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.flowContainer .react-flow__handle-left,
+.flowContainer .react-flow__handle-right {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.flowContainer .react-flow__handle:hover {
+  transform: scale(1.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.flowContainer .react-flow__handle-top:hover,
+.flowContainer .react-flow__handle-bottom:hover {
+  transform: translateX(-50%) scale(1.3);
+}
+
+.flowContainer .react-flow__handle-left:hover,
+.flowContainer .react-flow__handle-right:hover {
+  transform: translateY(-50%) scale(1.3);
+}
+
+/* React Flow Edge стили */
+.flowContainer .react-flow__edge-path {
+  stroke: #374151;
+  stroke-width: 2px;
+  fill: none;
+  transition: all 0.2s ease;
+}
+
+.flowContainer .react-flow__edge:hover .react-flow__edge-path {
+  stroke: #1f2937;
+  stroke-width: 3px;
+}
+
+.flowContainer .react-flow__edge.selected .react-flow__edge-path {
+  stroke: #3b82f6;
+  stroke-width: 3px;
+  filter: drop-shadow(0 2px 4px rgba(59, 130, 246, 0.3));
+}
+
+.flowContainer .react-flow__edge-text {
+  font-size: 10px;
+  font-weight: 500;
+  fill: #374151;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+.flowContainer .react-flow__edge.selected .react-flow__edge-text {
+  fill: #3b82f6;
+}/* Р
+асширенные стили для связей - улучшенная интерактивность */
+
+/* Анимированная подсветка при наведении */
+.flowContainer .react-flow__edge:hover .react-flow__edge-path {
+  stroke: #059669;
+  stroke-width: 4px;
+  filter: drop-shadow(0 0 8px rgba(5, 150, 105, 0.4));
+  animation: edgePulse 1.5s ease-in-out infinite;
+}
+
+@keyframes edgePulse {
+  0%, 100% { 
+    stroke-width: 4px; 
+    filter: drop-shadow(0 0 8px rgba(5, 150, 105, 0.4));
+  }
+  50% { 
+    stroke-width: 5px; 
+    filter: drop-shadow(0 0 12px rgba(5, 150, 105, 0.6));
+  }
+}
+
+/* Улучшенные стили для выбранных связей */
+.flowContainer .react-flow__edge.selected .react-flow__edge-path {
+  stroke: #2563eb;
+  stroke-width: 4px;
+  filter: drop-shadow(0 2px 8px rgba(37, 99, 235, 0.5));
+  stroke-dasharray: none;
+}
+
+/* Стили для разных типов связей */
+.flowContainer .react-flow__edge[data-edge-type="success"] .react-flow__edge-path {
+  stroke: #10b981;
+}
+
+.flowContainer .react-flow__edge[data-edge-type="error"] .react-flow__edge-path {
+  stroke: #ef4444;
+}
+
+.flowContainer .react-flow__edge[data-edge-type="condition"] .react-flow__edge-path {
+  stroke: #f59e0b;
+  stroke-dasharray: 8,4;
+}
+
+/* Улучшенные стили для подписей связей */
+.flowContainer .react-flow__edge-text {
+  font-size: 11px;
+  font-weight: 600;
+  fill: #374151;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+  dominant-baseline: middle;
+  text-anchor: middle;
+}
+
+.flowContainer .react-flow__edge-text-bg {
+  fill: rgba(255, 255, 255, 0.95);
+  stroke: rgba(55, 65, 81, 0.1);
+  stroke-width: 1;
+  rx: 4;
+  ry: 4;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.1));
+}
+
+.flowContainer .react-flow__edge:hover .react-flow__edge-text {
+  fill: #059669;
+  font-weight: 700;
+}
+
+.flowContainer .react-flow__edge:hover .react-flow__edge-text-bg {
+  fill: rgba(240, 253, 250, 0.98);
+  stroke: rgba(5, 150, 105, 0.2);
+  stroke-width: 1.5;
+}
+
+.flowContainer .react-flow__edge.selected .react-flow__edge-text {
+  fill: #2563eb;
+  font-weight: 700;
+}
+
+.flowContainer .react-flow__edge.selected .react-flow__edge-text-bg {
+  fill: rgba(239, 246, 255, 0.98);
+  stroke: rgba(37, 99, 235, 0.3);
+  stroke-width: 1.5;
+}
+
+/* Стили для маркеров стрелок */
+.flowContainer .react-flow__edge .react-flow__arrowhead {
+  fill: currentColor;
+  transition: all 0.2s ease;
+}
+
+.flowContainer .react-flow__edge:hover .react-flow__arrowhead {
+  fill: #059669;
+  transform: scale(1.2);
+}
+
+.flowContainer .react-flow__edge.selected .react-flow__arrowhead {
+  fill: #2563eb;
+  transform: scale(1.1);
+}
+
+/* Стили для connection line (при создании связи) */
+.flowContainer .react-flow__connection-line {
+  stroke: #3b82f6;
+  stroke-width: 3px;
+  stroke-dasharray: 8,4;
+  animation: connectionLineDash 1s linear infinite;
+}
+
+@keyframes connectionLineDash {
+  0% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 12; }
+}
+
+/* Стили для удаляемых связей */
+.flowContainer .react-flow__edge.removing .react-flow__edge-path {
+  stroke: #ef4444;
+  stroke-width: 3px;
+  stroke-dasharray: 4,4;
+  animation: edgeRemoving 0.5s ease-in-out;
+}
+
+@keyframes edgeRemoving {
+  0% { opacity: 1; }
+  50% { opacity: 0.3; }
+  100% { opacity: 0; }
+}
+
+/* Стили для связей в режиме отладки */
+.flowContainer.debug-mode .react-flow__edge-path {
+  stroke-width: 3px;
+}
+
+.flowContainer.debug-mode .react-flow__edge-text {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Адаптивные стили для мобильных устройств */
+@media (max-width: 768px) {
+  .flowContainer .react-flow__edge-path {
+    stroke-width: 3px;
+  }
+  
+  .flowContainer .react-flow__edge:hover .react-flow__edge-path {
+    stroke-width: 4px;
+  }
+  
+  .flowContainer .react-flow__edge-text {
+    font-size: 12px;
+  }
+}
+
+/* Стили для связей с высоким приоритетом */
+.flowContainer .react-flow__edge.high-priority .react-flow__edge-path {
+  stroke-width: 3px;
+  filter: drop-shadow(0 0 6px rgba(239, 68, 68, 0.3));
+}
+
+.flowContainer .react-flow__edge.high-priority:hover .react-flow__edge-path {
+  stroke: #dc2626;
+  stroke-width: 5px;
+  filter: drop-shadow(0 0 12px rgba(220, 38, 38, 0.5));
+}
+
+/* Стили для связей с низким приоритетом */
+.flowContainer .react-flow__edge.low-priority .react-flow__edge-path {
+  stroke: #9ca3af;
+  stroke-width: 1px;
+  opacity: 0.7;
+}
+
+.flowContainer .react-flow__edge.low-priority:hover .react-flow__edge-path {
+  stroke: #6b7280;
+  stroke-width: 2px;
+  opacity: 1;
+}/* Ада
+птивные стили для мобильных устройств */
+@media (max-width: 768px) {
+  .flowContainer .react-flow__edge-path {
+    stroke-width: 3px;
+  }
+  
+  .flowContainer .react-flow__edge:hover .react-flow__edge-path {
+    stroke-width: 4px;
+  }
+  
+  .flowContainer .react-flow__edge-text {
+    font-size: 12px;
+  }
+}

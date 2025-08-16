@@ -1,0 +1,66 @@
+/* Исправления для навигации канваса */
+
+/* Увеличиваем размер канваса и улучшаем навигацию */
+.react-flow {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 600px !important;
+  min-width: 800px !important;
+}
+
+/* Обеспечиваем правильную работу перетаскивания канваса */
+.react-flow__pane {
+  cursor: grab !important;
+  touch-action: none !important;
+  user-select: none !important;
+}
+
+.react-flow__pane:active {
+  cursor: grabbing !important;
+}
+
+/* Убеждаемся что контейнер канваса правильно настроен */
+.react-flow__container {
+  width: 100% !important;
+  height: 100% !important;
+  position: relative !important;
+}
+
+/* Улучшаем размеры редактора */
+.editor-content {
+  height: calc(100vh - 80px) !important;
+  display: flex !important;
+  overflow: hidden !important;
+}
+
+.flow-container {
+  flex: 1 !important;
+  position: relative !important;
+  background: #ffffff !important;
+  height: 100% !important;
+  width: 100% !important;
+  min-height: 600px !important;
+  min-width: 800px !important;
+  touch-action: none !important;
+  user-select: none !important;
+  cursor: grab !important;
+}
+
+.flow-container:active {
+  cursor: grabbing !important;
+}
+
+/* Исправляем возможные конфликты с pointer-events */
+.react-flow__viewport {
+  pointer-events: all !important;
+}
+
+/* Улучшаем видимость элементов управления */
+.react-flow__controls {
+  z-index: 10 !important;
+}
+
+/* Убеждаемся что фон канваса интерактивен */
+.react-flow__background {
+  pointer-events: all !important;
+}

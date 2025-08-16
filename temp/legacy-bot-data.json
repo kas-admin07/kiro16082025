@@ -1,0 +1,25 @@
+{
+  "id": "test_legacy_bot",
+  "name": "Тестовый бот (старая схема)",
+  "description": "Бот для тестирования миграции",
+  "token": "1234567890:AAEhBOweik6ad6PsUpxLjrpHSoUhd6X7-SI",
+  "messengerType": "telegram",
+  "configuration": {
+    "nodes": [
+      {
+        "id": "start",
+        "type": "start",
+        "config": {
+          "label": "Начало"
+        }
+      }
+    ],
+    "connections": [],
+    "variables": {},
+    "settings": {}
+  },
+  "_meta": {
+    "schemaVersion": 1,
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Command Handlers Types",
+  "description": "Общие типы команд для синхронизации между TypeScript и Python",
+  "version": "1.0.0",
+  
+  "definitions": {
+    "CommandResult": {
+      "type": "object",
+      "properties": {
+        "success": {
+          "type": "boolean",
+          "description": "Успешность выполнения команды"
+        },
+        "data": {
+          "description": "Данные результата выполнения"
+        },
+        "error": {
+          "type": "string",
+          "description": "Сообщение об ошибке"
+        },
+        "execution_time": {
+          "type": "number",
+          "description": "Время выполнения в миллисекундах"
+        }
+      },
+      "required": ["success"]
+    },
+    
+    "ExecutionContext": {
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "ID пользователя"
+        },
+        "sessionId": {
+          "type": "string",
+          "description": "ID сессии"
+        },
+        "timestamp": {
+          "type": "number",
+          "description": "Временная метка"
+        },
+        "metadata": {
+          "type": "object",
+          "description": "Дополнительные метаданные"
+        }
+      },
+      "required": ["timestamp"]
+    }
+  },
+  
+  "commands": {
+    "user": {
+      "description": "Команды для работы с пользователями",
+      "commands": {
+        "create": {
+          "description": "Создание нового пользователя",
+          "params": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Имя пользователя"
+              },
+              "email": {
+                "type": "string",
+                "format": "email",
+                "description": "Email пользователя"
+              }
+            },
+            "required": ["name", "email"]
+          },
+          "returns": {
+            "type": "object",
+            "properties": {
+              "id": {"type": "string"},
+              "name": {"type": "string"},
+              "email": {"type": "string"},
+              "createdAt": {"type": "string", "format": "date-time"}
+            }
+          }
+        },
+        "get": {
+          "description": "Получение пользователя по ID",
+          "params": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "ID пользователя"
+              }
+            },
+            "required": ["id"]
+          }
+        },
+        "update": {
+          "description": "Обновление данных пользователя",
+          "params": {
+            "type": "object",
+            "properties": {
+              "id": {"type": "string"},
+              "name": {"type": "string"},
+              "email": {"type": "string", "format": "email"}
+            },
+            "required": ["id"]
+          }
+        },
+        "delete": {
+          "description": "Удаление пользователя",
+          "params": {
+            "type": "object",
+            "properties": {
+              "id": {"type": "string"}
+            },
+            "required": ["id"]
+          }
+        },
+        "list": {
+          "description": "Получение списка всех пользователей",
+          "params": null,
+          "returns": {
+            "type": "array",
+            "items": {
+              "$ref": "#/commands/user/commands/create/returns"
+            }
+          }
+        },
+        "exists": {
+          "description": "Проверка существования пользователя",
+          "params": {
+            "$ref": "#/commands/user/commands/get/params"
+          },
+          "returns": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    
+    "data": {
+      "description": "Команды для обработки данных",
+      "commands": {
+        "read_json": {
+          "description": "Чтение JSON файла",
+          "params": {
+            "type": "object",
+            "properties": {
+              "file_path": {
+                "type": "string",
+                "description": "Путь к JSON файлу"
+              }
+            },
+            "required": ["file_path"]
+          },
+          "returns": {
+            "type": "object",
+            "description": "Содержимое JSON файла"
+          }
+        },
+        "write_json": {
+          "description": "Запись данных в JSON файл",
+          "params": {
+            "type": "object",
+            "properties": {
+              "file_path": {"type": "string"},
+              "data": {"description": "Данные для записи"}
+            },
+            "required": ["file_path", "data"]
+          },
+          "returns": {
+            "type": "boolean"
+          }
+        },
+        "read_csv": {
+          "description": "Чтение CSV файла",
+          "params": {
+            "type": "object",
+            "properties": {
+              "file_path": {"type": "string"},
+              "delimiter": {"type": "string", "default": ","}
+            },
+            "required": ["file_path"]
+          },
+          "returns": {
+            "type": "array",
+            "items": {"type": "object"}
+          }
+        },
+        "write_csv": {
+          "description": "Запись данных в CSV файл",
+          "params": {
+            "type": "object",
+            "properties": {
+              "file_path": {"type": "string"},
+              "data": {
+                "type": "array",
+                "items": {"type": "object"}
+              },
+              "delimiter": {"type": "string", "default": ","}
+            },
+            "required": ["file_path", "data"]
+          }
+        },
+        "filter": {
+          "description": "Фильтрация данных по условию",
+          "params": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "array",
+                "items": {"type": "object"}
+              },
+              "field": {"type": "string"},
+              "value": {"description": "Значение для сравнения"},
+              "operator": {
+                "type": "string",
+                "enum": ["eq", "ne", "gt", "lt", "contains"],
+                "default": "eq"
+              }
+            },
+            "required": ["data", "field", "value"]
+          }
+        },
+        "transform": {
+          "description": "Трансформация данных",
+          "params": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "array",
+                "items": {"type": "object"}
+              },
+              "transformations": {
+                "type": "object",
+                "description": "Правила трансформации"
+              }
+            },
+            "required": ["data"]
+          }
+        }
+      }
+    },
+    
+    "auth": {
+      "description": "Команды авторизации",
+      "commands": {
+        "login": {
+          "description": "Вход в систему",
+          "params": {
+            "type": "object",
+            "properties": {
+              "username": {"type": "string"},
+              "password": {"type": "string"}
+            },
+            "required": ["username", "password"]
+          }
+        },
+        "logout": {
+          "description": "Выход из системы",
+          "params": {
+            "type": "object",
+            "properties": {
+              "sessionId": {"type": "string"}
+            },
+            "required": ["sessionId"]
+          }
+        },
+        "verify_token": {
+          "description": "Проверка токена",
+          "params": {
+            "type": "object",
+            "properties": {
+              "token": {"type": "string"}
+            },
+            "required": ["token"]
+          }
+        }
+      }
+    },
+    
+    "react": {
+      "description": "React компоненты как команды",
+      "commands": {
+        "render_component": {
+          "description": "Рендер React компонента",
+          "params": {
+            "type": "object",
+            "properties": {
+              "component": {"type": "string"},
+              "props": {"type": "object"}
+            },
+            "required": ["component"]
+          }
+        },
+        "update_state": {
+          "description": "Обновление состояния компонента",
+          "params": {
+            "type": "object",
+            "properties": {
+              "componentId": {"type": "string"},
+              "state": {"type": "object"}
+            },
+            "required": ["componentId", "state"]
+          }
+        }
+      }
+    }
+  },
+  
+  "patterns": {
+    "command_key": {
+      "pattern": "^[a-z]+:[a-z_]+$",
+      "description": "Формат ключа команды: функция:команда",
+      "examples": ["user:create", "data:read_json", "auth:login"]
+    },
+    "module_name": {
+      "pattern": "^[a-z]+$",
+      "description": "Название модуля (функции)",
+      "examples": ["user", "data", "auth", "react"]
+    }
+  }
+}

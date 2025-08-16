@@ -1,0 +1,16 @@
+{
+  "timestamp": "2025-08-16T01:17:18.430Z",
+  "summary": {
+    "criticalIssues": 0,
+    "warningIssues": 1,
+    "recommendations": 0
+  },
+  "issues": [
+    {
+      "severity": "warning",
+      "message": "Много вызовов setState (26), может вызывать частые обновления",
+      "timestamp": "2025-08-16T01:17:18.381Z"
+    }
+  ],
+  "recommendations": []
+}

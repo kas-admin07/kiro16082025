@@ -1,0 +1,147 @@
+.bidirectionalEdge {
+  transition: all 0.2s ease;
+}
+
+.bidirectionalEdge:hover {
+  filter: drop-shadow(0 0 4px rgba(59, 130, 246, 0.4));
+}
+
+.bidirectionalEdge.selected {
+  filter: drop-shadow(0 0 6px rgba(59, 130, 246, 0.6));
+}
+
+.bidirectionalPath {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.bidirectionalPath:hover {
+  filter: drop-shadow(0 0 4px rgba(59, 130, 246, 0.4));
+}
+
+.arrowMarker {
+  transition: fill 0.2s ease;
+}
+
+.edgeLabel {
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 2px 6px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.labelContent {
+  color: #374151;
+  font-weight: 500;
+  white-space: nowrap;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.labelContent.labelHovered {
+  color: #1d4ed8;
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 3px;
+  padding: 1px 3px;
+}
+
+.navigationIndicator {
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.navigationArrow {
+  background: #10b981;
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.4);
+  animation: navigationPulse 1s ease-in-out;
+}
+
+/* Анимации */
+@keyframes dash {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -10;
+  }
+}
+
+@keyframes navigationPulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+}
+
+/* Стили для разных состояний стрелки */
+.bidirectionalEdge[data-navigating="true"] {
+  stroke: #10b981 !important;
+  stroke-width: 3 !important;
+  stroke-dasharray: 5,5;
+  animation: dash 1s linear infinite;
+}
+
+.bidirectionalEdge[data-direction="forward"] .arrowMarker {
+  fill: #10b981;
+}
+
+.bidirectionalEdge[data-direction="backward"] .arrowMarker {
+  fill: #f59e0b;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .edgeLabel {
+    font-size: 11px;
+    padding: 1px 4px;
+  }
+  
+  .labelContent {
+    max-width: 80px;
+  }
+  
+  .navigationArrow {
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+  }
+}
+
+/* Высокий контраст для доступности */
+@media (prefers-contrast: high) {
+  .bidirectionalEdge {
+    stroke-width: 3 !important;
+  }
+  
+  .edgeLabel {
+    background: white;
+    border: 2px solid #000;
+  }
+  
+  .labelContent {
+    color: #000;
+    font-weight: 600;
+  }
+}

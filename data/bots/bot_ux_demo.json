@@ -1,0 +1,141 @@
+{
+  "id": "ux_demo_bot",
+  "userId": 123456,
+  "name": "🎯 UX Demo - Улубот",
+  "description": "Демонстрация новых возможностей визуального редактора",
+  "token": "7385517445:A2HhJI",
+  "status": "draft",
+  "messengerType": "telegram",
+  "useVisualEditor": true,
+  "configuration": {
+    "nodes": [
+      {
+        "id": "entry_point",
+        "type": "entry-point",
+        "position": {
+          "x": 100,
+          "y": 200
+        },
+        "config": {
+          "triggerType": "start_command",
+          "description": "Пользователь запускает бота командой /start"
+        }
+      },
+      {
+        "id": "main_menu",
+        "type": "interactive-menu",
+        "position": {
+          "x": 400,
+          "y": 200
+        },
+        "config": {
+          "title": "Главное меню",
+          "message": "🎯 Добро пожаловать в улучшенный тестовый бот!",
+          "parse_mode": "HTML",
+          "keyboardType": "inline",
+          "buttonsPerRow": 2,
+          "buttons": [
+            {
+              "id": "btn_help",
+              "text": "📖 Справка",
+              "type": "callback",
+              "value": "help",
+              "row": 0,
+              "column": 0
+            },
+            {
+              "id": "btn_test",
+              "text": "🧪 Тест",
+              "type": "callback",
+              "value": "test",
+              "row": 0,
+              "column": 1
+            },
+            {
+              "id": "btn_about",
+              "text": "ℹ️ О боте",
+              "type": "callback",
+              "value": "about",
+              "row": 1,
+              "column": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "test_response",
+        "type": "message",
+        "position": {
+          "x": 700,
+          "y": 100
+        },
+        "config": {
+          "message": "🧪 Это тестовое сообщение!",
+          "parse_mode": "HTML"
+        }
+      },
+      {
+        "id": "about_response",
+        "type": "message",
+        "position": {
+          "x": 700,
+          "y": 300
+        },
+        "config": {
+          "message": "ℹ️ Демо-бот для тестирования UX возможностей",
+          "parse_mode": "HTML"
+        }
+      }
+    ],
+    "connections": [
+      {
+        "id": "entry_to_menu",
+        "sourceNodeId": "entry_point",
+        "sourceOutput": "output",
+        "targetNodeId": "main_menu",
+        "targetInput": "input"
+      },
+      {
+        "id": "menu_to_test",
+        "sourceNodeId": "main_menu",
+        "sourceOutput": "btn_test",
+        "targetNodeId": "test_response",
+        "targetInput": "input"
+      },
+      {
+        "id": "menu_to_about",
+        "sourceNodeId": "main_menu",
+        "sourceOutput": "btn_about",
+        "targetNodeId": "about_response",
+        "targetInput": "input"
+      }
+    ],
+    "variables": {},
+    "settings": {
+      "uxDemo": true,
+      "version": "2.0"
+    }
+  },
+  "template": {
+    "name": "UX Demo",
+    "category": "demo",
+    "customizations": {
+      "newUXFeatures": [
+        "entry-point",
+        "interactive-menu",
+        "improved-navigation"
+      ]
+    }
+  },
+  "stats": {
+    "messagesProcessed": 0,
+    "activeUsers": 0,
+    "errorCount": 0,
+    "lastActivity": null
+  },
+  "timestamps": {
+    "createdAt": "2025-01-30T15:00:00.000Z",
+    "updatedAt": "2025-01-30T15:00:00.000Z",
+    "lastModified": "2025-01-30T15:00:00.000Z"
+  }
+}

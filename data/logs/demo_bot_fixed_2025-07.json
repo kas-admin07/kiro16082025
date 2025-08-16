@@ -1,0 +1,1212 @@
+[
+  {
+    "timestamp": "2025-07-19T02:55:00.160Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.177Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.186Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.205Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.236Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 555
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.286Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.317Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.348Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.383Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.411Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.424Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.433Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 555
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.458Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.474Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.506Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.539Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.568Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.585Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.589Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.593Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 111
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.617Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.623Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.650Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.680Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.685Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.733Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.760Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.792Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.805Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.823Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.839Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.888Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.907Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 555
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.951Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.957Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:00.970Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 555
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.043Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.055Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.074Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.084Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.089Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.121Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.137Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.154Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.169Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.183Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.191Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.207Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 444
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.234Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.240Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.264Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.296Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.305Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:55:01.332Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.693Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.717Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.721Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.753Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.759Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.783Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.799Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.815Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.819Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.848Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.852Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.859Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.879Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.895Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.900Z",
+    "eventType": "command",
+    "data": {
+      "userId": 333,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.903Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.928Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.944Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.951Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.976Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:30.982Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.007Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.016Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.038Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.046Z",
+    "eventType": "command",
+    "data": {
+      "userId": 111,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.052Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.061Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 111
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.086Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.094Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.118Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.127Z",
+    "eventType": "command",
+    "data": {
+      "userId": 222,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.149Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.153Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.181Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.188Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/help",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.233Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Привет!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.237Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.260Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Хорошо",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.267Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 444
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.294Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.326Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.333Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.355Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.363Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.368Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 111
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.387Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.396Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 555
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.399Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 555
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.417Z",
+    "eventType": "message",
+    "data": {
+      "userId": 111,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.425Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 111
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.469Z",
+    "eventType": "message",
+    "data": {
+      "userId": 333,
+      "messageText": "Пока!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.482Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 333
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.510Z",
+    "eventType": "message",
+    "data": {
+      "userId": 444,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.514Z",
+    "eventType": "command",
+    "data": {
+      "userId": 444,
+      "command": "/menu",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.542Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.559Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Как дела?",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.564Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка",
+      "stack": "Error: Тестовая ошибка\n    at demoLoggingFixed (C:\\Users\\пользователь\\Documents\\kiro\\demo_logging_fixed.js:44:31)",
+      "context": {
+        "context": "demo",
+        "userId": 555
+      }
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.593Z",
+    "eventType": "message",
+    "data": {
+      "userId": 555,
+      "messageText": "Спасибо!",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.597Z",
+    "eventType": "command",
+    "data": {
+      "userId": 555,
+      "command": "/settings",
+      "args": []
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.621Z",
+    "eventType": "message",
+    "data": {
+      "userId": 222,
+      "messageText": "Отлично работает",
+      "messageType": "text"
+    },
+    "botId": "demo_bot_fixed"
+  },
+  {
+    "timestamp": "2025-07-19T02:58:31.629Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "messageText": "Ответ бота",
+      "chatId": -123456789,
+      "userId": 222
+    },
+    "botId": "demo_bot_fixed"
+  }
+]

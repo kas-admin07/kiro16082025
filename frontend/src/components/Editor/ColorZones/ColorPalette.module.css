@@ -1,0 +1,127 @@
+/* Стили для палитры цветов */
+
+.colorPalette {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 16px;
+  min-width: 240px;
+  z-index: 1000;
+}
+
+.paletteHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.paletteHeader h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #6b7280;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.closeButton:hover {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+/* Сетка цветов */
+.colorGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.colorButton {
+  width: 40px;
+  height: 40px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.colorButton:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.colorButton.selected {
+  border-color: #1f2937;
+  transform: scale(1.1);
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.checkmark {
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Подвал палитры */
+.paletteFooter {
+  text-align: center;
+  color: #6b7280;
+  font-size: 11px;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 8px;
+}
+
+/* Анимация появления */
+.colorPalette {
+  animation: paletteAppear 0.2s ease-out;
+}
+
+@keyframes paletteAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .colorPalette {
+    min-width: 200px;
+    padding: 12px;
+  }
+  
+  .colorGrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  
+  .colorButton {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .paletteHeader h4 {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "typescript-test-bot",
+  "version": "1.0.0",
+  "description": "Тестовый бот для проверки TypeScript экспортера",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "chatbot",
+    "exported"
+  ],
+  "author": "Bot Constructor",
+  "license": "MIT"
+}

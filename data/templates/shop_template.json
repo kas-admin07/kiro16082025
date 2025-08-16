@@ -1,0 +1,51 @@
+{
+  "id": "template_интернет-магазин",
+  "name": "Интернет-магазин",
+  "type": "advanced",
+  "description": "Шаблон бота: Интернет-магазин",
+  "version": "1.0.0",
+  "nodes": [
+    {
+      "id": "entry-point",
+      "type": "entry-point",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "data": {
+        "title": "Точка входа",
+        "message": "Добро пожаловать!"
+      }
+    },
+    {
+      "id": "main-menu",
+      "type": "interactive-menu",
+      "position": {
+        "x": 300,
+        "y": 100
+      },
+      "data": {
+        "title": "Главное меню магазина",
+        "buttons": [
+          {
+            "text": "Каталог товаров",
+            "action": "show_catalog"
+          },
+          {
+            "text": "Корзина",
+            "action": "show_cart"
+          },
+          {
+            "text": "Поддержка",
+            "action": "contact_support"
+          }
+        ]
+      }
+    }
+  ],
+  "connections": [],
+  "settings": {
+    "language": "ru",
+    "timezone": "Europe/Moscow"
+  }
+}

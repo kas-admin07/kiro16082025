@@ -1,0 +1,159 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kiro Bot Constructor Configuration Schema",
+  "description": "Схема конфигурации для Bot Constructor проекта",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Название бота",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "description": {
+      "type": "string",
+      "description": "Описание бота",
+      "maxLength": 500
+    },
+    "version": {
+      "type": "string",
+      "description": "Версия бота",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "exported": {
+      "type": "string",
+      "description": "Дата экспорта в формате ISO",
+      "format": "date-time"
+    },
+    "variables": {
+      "type": "object",
+      "description": "Переменные бота",
+      "patternProperties": {
+        "^[a-zA-Z_][a-zA-Z0-9_]*$": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "string",
+                "number",
+                "boolean",
+                "object",
+                "array"
+              ],
+              "description": "Тип переменной"
+            },
+            "defaultValue": {
+              "description": "Значение по умолчанию"
+            },
+            "description": {
+              "type": "string",
+              "description": "Описание переменной"
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "nodes": {
+      "type": "array",
+      "description": "Узлы бота",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Уникальный идентификатор узла"
+          },
+          "type": {
+            "type": "string",
+            "description": "Тип узла"
+          },
+          "position": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "x",
+              "y"
+            ]
+          },
+          "config": {
+            "type": "object",
+            "description": "Конфигурация узла"
+          }
+        },
+        "required": [
+          "id",
+          "type"
+        ]
+      }
+    },
+    "connections": {
+      "type": "array",
+      "description": "Соединения между узлами",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "sourceNodeId": {
+            "type": "string"
+          },
+          "sourceOutput": {
+            "type": "string"
+          },
+          "targetNodeId": {
+            "type": "string"
+          },
+          "targetInput": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "sourceNodeId",
+          "targetNodeId"
+        ]
+      }
+    },
+    "settings": {
+      "type": "object",
+      "description": "Настройки бота",
+      "properties": {
+        "platform": {
+          "type": "string",
+          "enum": [
+            "telegram",
+            "max"
+          ],
+          "description": "Платформа мессенджера"
+        },
+        "token": {
+          "type": "string",
+          "description": "Токен бота (зашифрованный)"
+        },
+        "useVisualEditor": {
+          "type": "boolean",
+          "description": "Использовать визуальный редактор"
+        }
+      }
+    }
+  },
+  "required": [
+    "name",
+    "version"
+  ],
+  "additionalProperties": true
+}

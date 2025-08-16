@@ -1,0 +1,68 @@
+{
+  "timestamp": "2025-08-16T02:32:48.447Z",
+  "summary": {
+    "criticalDifferencesFound": 7,
+    "possibleCausesIdentified": 5,
+    "recommendationsGenerated": 6
+  },
+  "criticalDifferences": [
+    {
+      "category": "Различия в структуре ключей",
+      "details": "+config.description, +config.triggerType, -config.buttons, -config.buttonsPerRow, -config.keyboardType, -config.message, -config.parse_mode, -config.title",
+      "timestamp": "2025-08-16T02:32:48.190Z",
+      "severity": "critical"
+    },
+    {
+      "category": "Ключи в config",
+      "details": "Entry: color,description,icon,label,triggerType, Other: buttons,buttonsPerRow,color,icon,keyboardType,label,message,parse_mode,title",
+      "timestamp": "2025-08-16T02:32:48.208Z",
+      "severity": "critical"
+    },
+    {
+      "category": "Условные стили",
+      "details": "{\r\n    const baseClass = adaptedData.isEntryPoint ? styles.entryPointNode : styles.improvedNode;\r\n    const categoryClass = styles[`${adaptedData.category}",
+      "timestamp": "2025-08-16T02:32:48.267Z",
+      "severity": "critical"
+    },
+    {
+      "category": "Условные handles",
+      "details": "{!adaptedData.isEntryPoint && (\r\n        <Handle\r\n          type=\"target\"\r\n          position={Position.Left}",
+      "timestamp": "2025-08-16T02:32:48.271Z",
+      "severity": "critical"
+    },
+    {
+      "category": "Различия в CSS свойствах",
+      "details": "-border-radius, -min-width, -max-width, -box-shadow, -transition, -position, -cursor, -font-family",
+      "timestamp": "2025-08-16T02:32:48.319Z",
+      "severity": "critical"
+    },
+    {
+      "category": "Условный handle",
+      "details": "!adaptedData.isEntryPoint && (\r\n        <Handle\r\n          type=\"target\"\r\n          position={Position.Left}\r\n          className={`${styles.improvedHandle} ${styles.target}`}\r\n        />",
+      "timestamp": "2025-08-16T02:32:48.344Z",
+      "severity": "critical"
+    },
+    {
+      "category": "Смешанная логика handles",
+      "details": "Есть и условные и безусловные handles",
+      "timestamp": "2025-08-16T02:32:48.347Z",
+      "severity": "critical"
+    }
+  ],
+  "possibleCauses": [
+    "Различная структура данных может вызывать нестабильность рендеринга",
+    "Условные handles могут вызывать нестабильность других узлов",
+    "Различные CSS свойства могут влиять на стабильность рендеринга",
+    "Условные handles создают разную структуру DOM для разных типов узлов",
+    "Смешанная логика handles может вызывать нестабильность рендеринга"
+  ],
+  "recommendations": [
+    "Унифицировать handles для всех типов узлов",
+    "Ограничить использование isEntryPoint только стилями",
+    "Использовать одинаковые CSS свойства для стабильности",
+    "Обеспечить одинаковую структуру данных для всех типов",
+    "Добавить React.memo для оптимизации",
+    "Создать единый универсальный компонент узла"
+  ],
+  "conclusion": "Основные проблемы: условные handles, специальная обработка isEntryPoint, различия в CSS. Рекомендуется унификация обработки всех типов узлов."
+}

@@ -1,0 +1,28 @@
+{
+  "name": "test-export-bot",
+  "version": "1.0.0",
+  "description": "Бот для тестирования системы экспорта в Node.js код",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "chatbot",
+    "exported"
+  ],
+  "author": "Bot Constructor",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

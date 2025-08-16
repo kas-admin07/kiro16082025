@@ -1,0 +1,8 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["exported-bots/*/config.json"],
+      "url": "./.kiro/config_schema.json"
+    }
+  ]
+}

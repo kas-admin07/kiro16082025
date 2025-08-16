@@ -1,0 +1,44 @@
+[
+  {
+    "timestamp": "2025-07-27T10:11:05.047Z",
+    "eventType": "message",
+    "data": {
+      "userId": 54321,
+      "messageText": "Тестовое сообщение для API",
+      "messageType": "text"
+    },
+    "botId": "api-test-bot"
+  },
+  {
+    "timestamp": "2025-07-27T10:11:05.056Z",
+    "eventType": "command",
+    "data": {
+      "userId": 54321,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "api-test-bot"
+  },
+  {
+    "timestamp": "2025-07-27T10:11:05.080Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "userId": 54321,
+      "nodeId": "welcome"
+    },
+    "botId": "api-test-bot"
+  },
+  {
+    "timestamp": "2025-07-27T10:11:05.095Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка API",
+      "stack": "Error: Тестовая ошибка API\n    at testLogsAPI (C:\\Users\\пользователь\\Documents\\kiro\\src\\test-logging-system.js:957:38)\n    at async main (C:\\Users\\пользователь\\Documents\\kiro\\src\\test-logging-system.js:1128:19)",
+      "context": {
+        "userId": 54321
+      }
+    },
+    "botId": "api-test-bot"
+  }
+]

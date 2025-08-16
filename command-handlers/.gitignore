@@ -1,0 +1,129 @@
+# Зависимости
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# TypeScript
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+!example.js
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Временные файлы
+.tmp/
+.temp/
+*.tmp
+*.temp
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Операционная система
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Переменные окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Конфиденциальные данные (согласно требованиям пользователя)
+sessions/
+Sessions/
+*.session
+*.session-journal
+config/**/api_keys.json
+config/**/tokens.json
+.secrets/
+secrets/
+
+# Кэш
+.cache/
+.parcel-cache/
+.npm/
+.yarn/
+.pnp.*
+
+# Coverage отчеты
+coverage/
+*.lcov
+.nyc_output/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Виртуальные окружения Python
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Локальные файлы данных
+data/local/
+data/temp/
+*.sqlite
+*.db
+
+# Резервные копии
+*.bak
+*.backup
+*.old
+
+# Документация (генерируемая)
+docs/_build/
+docs/build/
+
+# Пользовательские исключения
+# Добавьте сюда файлы, специфичные для вашего проекта

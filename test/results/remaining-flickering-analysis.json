@@ -1,0 +1,58 @@
+{
+  "timestamp": "2025-08-16T02:52:05.357Z",
+  "issues": [
+    {
+      "title": "Нестабильные inline style объекты",
+      "description": "Создают новые объекты на каждом рендере",
+      "severity": "medium"
+    },
+    {
+      "title": "Transition: all",
+      "description": "Может вызывать нежелательные анимации",
+      "severity": "medium"
+    },
+    {
+      "title": "Бесконечные CSS анимации",
+      "description": "Могут влиять на производительность",
+      "severity": "medium"
+    },
+    {
+      "title": "onNodesChange не мемоизирован",
+      "description": "Может вызывать лишние перерендеры",
+      "severity": "medium"
+    },
+    {
+      "title": "onEdgesChange не мемоизирован",
+      "description": "Может вызывать лишние перерендеры",
+      "severity": "medium"
+    },
+    {
+      "title": "onConnect не мемоизирован",
+      "description": "Может вызывать лишние перерендеры",
+      "severity": "medium"
+    },
+    {
+      "title": "nodeTypes не мемоизирован",
+      "description": "Вызывает перерендер всех узлов",
+      "severity": "medium"
+    }
+  ],
+  "recommendations": [
+    "Вынести style объекты в useMemo или константы",
+    "Заменить \"transition: all\" на конкретные свойства",
+    "Обернуть nodeTypes в useMemo",
+    "Добавить кастомную функцию сравнения для React.memo"
+  ],
+  "criticalFixes": [
+    "1. Мемоизировать nodeTypes в React Flow",
+    "2. Обернуть все обработчики событий в useCallback",
+    "3. Вынести inline style объекты в useMemo",
+    "4. Заменить \"transition: all\" на конкретные свойства",
+    "5. Добавить кастомную функцию сравнения для React.memo"
+  ],
+  "summary": {
+    "totalIssues": 7,
+    "totalRecommendations": 4,
+    "severity": "high"
+  }
+}

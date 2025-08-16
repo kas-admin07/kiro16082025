@@ -1,0 +1,197 @@
+{
+  "typescript_optimization": {
+    "description": "Словарь команд для оптимизации TypeScript/React проекта",
+    "version": "1.0.0",
+    "commands": {
+      "state": {
+        "async": {
+          "description": "Генерация хука для асинхронных операций",
+          "template": "useAsyncOperation",
+          "generates": [
+            "useState для loading/error/data",
+            "useCallback для execute функции",
+            "Обработка уведомлений",
+            "TypeScript интерфейсы"
+          ],
+          "replaces": "158 строк кода → 1 команда",
+          "usage": {
+            "action": "state.async",
+            "name": "botData",
+            "options": {
+              "successMessage": "Данные загружены",
+              "errorMessage": "Ошибка загрузки"
+            }
+          }
+        },
+        "context": {
+          "description": "Генерация React Context с reducer",
+          "template": "AppContext",
+          "generates": [
+            "createContext",
+            "useReducer",
+            "Provider компонент",
+            "Custom hook"
+          ],
+          "replaces": "235 строк кода → 1 команда",
+          "usage": {
+            "action": "state.context",
+            "entity": "App",
+            "state": ["bots", "currentBot", "loading", "error"],
+            "actions": ["SET_LOADING", "SET_BOTS", "UPDATE_BOT"]
+          }
+        }
+      },
+      "crud": {
+        "generate": {
+          "description": "Автогенерация CRUD операций",
+          "generates": [
+            "fetch функции",
+            "create/update/delete методы",
+            "TypeScript типы",
+            "Error handling"
+          ],
+          "replaces": "~100 строк на entity → 1 команда",
+          "usage": {
+            "action": "crud.generate",
+            "entity": "Bot",
+            "fields": {
+              "id": "string",
+              "name": "string",
+              "status": "'active' | 'draft' | 'paused'",
+              "configuration": "object"
+            },
+            "endpoints": {
+              "base": "/api/bots",
+              "methods": ["GET", "POST", "PUT", "DELETE"]
+            }
+          }
+        }
+      },
+      "components": {
+        "lazy": {
+          "description": "Автоматическое создание lazy компонентов",
+          "generates": [
+            "React.lazy импорт",
+            "Suspense обертка",
+            "LoadingSpinner",
+            "Error boundary"
+          ],
+          "usage": {
+            "action": "components.lazy",
+            "components": [
+              {"name": "Dashboard", "path": "./Dashboard/Dashboard"},
+              {"name": "Editor", "path": "./Editor/Editor"}
+            ],
+            "fallback": "LoadingSpinner"
+          }
+        },
+        "error_boundary": {
+          "description": "Генерация Error Boundary компонента",
+          "generates": [
+            "Class component",
+            "getDerivedStateFromError",
+            "componentDidCatch",
+            "Fallback UI"
+          ],
+          "usage": {
+            "action": "components.error_boundary",
+            "name": "IntegratedEditorErrorBoundary",
+            "fallback": {
+              "title": "Произошла ошибка в редакторе",
+              "actions": ["reload"]
+            }
+          }
+        }
+      },
+      "hooks": {
+        "save_status": {
+          "description": "Хук для отслеживания статуса сохранения",
+          "generates": [
+            "useState для статуса",
+            "useEffect для автосохранения",
+            "debounce логика",
+            "Индикаторы состояния"
+          ],
+          "usage": {
+            "action": "hooks.save_status",
+            "entity": "bot",
+            "autosave": true,
+            "delay": 1000
+          }
+        },
+        "notifications": {
+          "description": "Система уведомлений",
+          "generates": [
+            "useContext для уведомлений",
+            "showSuccess/showError методы",
+            "Toast компоненты",
+            "Автоскрытие"
+          ],
+          "usage": {
+            "action": "hooks.notifications",
+            "types": ["success", "error", "warning", "info"],
+            "position": "top-right",
+            "duration": 3000
+          }
+        }
+      },
+      "types": {
+        "interfaces": {
+          "description": "Автогенерация TypeScript интерфейсов",
+          "generates": [
+            "Entity интерфейсы",
+            "API response типы",
+            "Action типы",
+            "State типы"
+          ],
+          "usage": {
+            "action": "types.interfaces",
+            "entities": [
+              {
+                "name": "Bot",
+                "fields": {
+                  "id": "string",
+                  "name": "string",
+                  "status": "BotStatus",
+                  "stats": "BotStats"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "optimization": {
+        "bundle": {
+          "description": "Оптимизация сборки",
+          "actions": [
+            "Code splitting",
+            "Tree shaking",
+            "Lazy loading",
+            "Chunk optimization"
+          ],
+          "usage": {
+            "action": "optimization.bundle",
+            "strategy": "route-based",
+            "chunks": ["vendor", "common", "runtime"]
+          }
+        }
+      }
+    },
+    "templates": {
+      "react_component": {
+        "functional": "import React from 'react';\n\ninterface {{name}}Props {\n  // props\n}\n\nconst {{name}}: React.FC<{{name}}Props> = () => {\n  return (\n    <div>\n      {{name}}\n    </div>\n  );\n};\n\nexport default {{name}};",
+        "with_hooks": "import React, { useState, useEffect } from 'react';\n\ninterface {{name}}Props {\n  // props\n}\n\nconst {{name}}: React.FC<{{name}}Props> = () => {\n  const [state, setState] = useState();\n\n  useEffect(() => {\n    // effect\n  }, []);\n\n  return (\n    <div>\n      {{name}}\n    </div>\n  );\n};\n\nexport default {{name}};"
+      }
+    },
+    "statistics": {
+      "potential_savings": {
+        "useAsyncOperation": "158 строк → 1 команда",
+        "AppContext": "235 строк → 1 команда",
+        "CRUD операции": "~100 строк на entity → 1 команда",
+        "Error Boundaries": "~50 строк → 1 команда",
+        "Lazy Components": "~30 строк на компонент → 1 команда"
+      },
+      "total_reduction": "~60% кода через автогенерацию"
+    }
+  }
+}

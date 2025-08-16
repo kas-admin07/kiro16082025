@@ -1,0 +1,36 @@
+{
+  "id": "start-node-test",
+  "type": "start",
+  "position": {
+    "x": 100,
+    "y": 100
+  },
+  "data": {
+    "label": "Тестовый стартовый узел",
+    "description": "Узел для тестирования токенов",
+    "platform": "telegram",
+    "token": "1234567890:AAEhBOweik6ad6PsUpxLjrpHSoUhd6X7-SI",
+    "tokenValidation": {
+      "isValidating": false,
+      "isValid": true,
+      "botInfo": {
+        "id": 1234567890,
+        "username": "test_bot",
+        "firstName": "Test Bot"
+      }
+    },
+    "botConfig": {
+      "platform": "telegram",
+      "token": "1234567890:AAEhBOweik6ad6PsUpxLjrpHSoUhd6X7-SI",
+      "validation": {
+        "isValidating": false,
+        "isValid": true,
+        "botInfo": {
+          "id": 1234567890,
+          "username": "test_bot",
+          "firstName": "Test Bot"
+        }
+      }
+    }
+  }
+}

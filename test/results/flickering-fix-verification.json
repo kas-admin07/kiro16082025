@@ -1,0 +1,72 @@
+{
+  "timestamp": "2025-08-16T01:19:20.069Z",
+  "summary": {
+    "passed": 8,
+    "failed": 3,
+    "successRate": 72.7,
+    "fixStatus": "ЧАСТИЧНО ИСПРАВЛЕНО"
+  },
+  "details": [
+    {
+      "type": "passed",
+      "message": "useMemo импортирован в NodeDataAdapter",
+      "timestamp": "2025-08-16T01:19:19.916Z"
+    },
+    {
+      "type": "passed",
+      "message": "useAdaptedNodeData хук создан",
+      "timestamp": "2025-08-16T01:19:19.951Z"
+    },
+    {
+      "type": "passed",
+      "message": "useAdaptedNodesData хук создан",
+      "timestamp": "2025-08-16T01:19:19.953Z"
+    },
+    {
+      "type": "passed",
+      "message": "React.memo используется в ImprovedNode",
+      "timestamp": "2025-08-16T01:19:19.966Z"
+    },
+    {
+      "type": "passed",
+      "message": "adaptedData мемоизирован",
+      "timestamp": "2025-08-16T01:19:19.969Z"
+    },
+    {
+      "type": "passed",
+      "message": "getNodeClass мемоизирован",
+      "timestamp": "2025-08-16T01:19:19.995Z"
+    },
+    {
+      "type": "failed",
+      "message": "Недостаточно мемоизации",
+      "timestamp": "2025-08-16T01:19:19.997Z"
+    },
+    {
+      "type": "passed",
+      "message": "nodeTypesConfig мемоизирован",
+      "timestamp": "2025-08-16T01:19:20.020Z"
+    },
+    {
+      "type": "passed",
+      "message": "edgeTypesConfig мемоизирован",
+      "timestamp": "2025-08-16T01:19:20.022Z"
+    },
+    {
+      "type": "failed",
+      "message": "Не все обработчики оптимизированы",
+      "timestamp": "2025-08-16T01:19:20.024Z"
+    },
+    {
+      "type": "failed",
+      "message": "Сборка неполная",
+      "timestamp": "2025-08-16T01:19:20.036Z"
+    }
+  ],
+  "recommendations": [
+    "Исправить оставшиеся проблемы оптимизации",
+    "Протестировать в браузере для подтверждения устранения мигания",
+    "Проверить производительность на больших схемах",
+    "Мониторить консоль браузера на предмет ошибок"
+  ]
+}

@@ -1,0 +1,179 @@
+/* Стили для цветной зоны группировки */
+
+.colorZone {
+  position: absolute;
+  border: 2px dashed transparent;
+  border-radius: 8px;
+  pointer-events: all;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 1; /* Под узлами, но над канвасом */
+  min-width: 120px;
+  min-height: 80px;
+}
+
+.colorZone:hover {
+  opacity: 0.8;
+  transform: scale(1.01);
+}
+
+.colorZone.selected {
+  border-style: solid;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+}
+
+/* Заголовок зоны */
+.zoneHeader {
+  position: absolute;
+  top: -24px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.zoneName {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nameInput {
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid #d1d5db;
+  border-radius: 3px;
+  padding: 2px 4px;
+  width: 100px;
+  background: white;
+}
+
+.nameInput:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px #3b82f6;
+}
+
+/* Контролы зоны */
+.zoneControls {
+  display: flex;
+  gap: 4px;
+}
+
+.editButton,
+.deleteButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 10px;
+  padding: 2px;
+  border-radius: 2px;
+  transition: background-color 0.2s;
+}
+
+.editButton:hover {
+  background-color: #f3f4f6;
+}
+
+.deleteButton:hover {
+  background-color: #fee2e2;
+}
+
+/* Информация о зоне */
+.zoneInfo {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 10px;
+  color: #6b7280;
+  pointer-events: none;
+}
+
+.nodeCount {
+  font-weight: 500;
+}
+
+/* Индикатор выделения */
+.selectionIndicator {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border: 2px solid;
+  border-radius: 10px;
+  pointer-events: none;
+  animation: selectionPulse 2s ease-in-out infinite;
+}
+
+@keyframes selectionPulse {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: scale(1.02);
+  }
+}
+
+/* Размеры зон */
+.colorZone.small {
+  min-width: 80px;
+  min-height: 60px;
+}
+
+.colorZone.medium {
+  min-width: 120px;
+  min-height: 80px;
+}
+
+.colorZone.large {
+  min-width: 200px;
+  min-height: 120px;
+}
+
+/* Состояния зоны */
+.colorZone.empty {
+  border-style: dotted;
+  opacity: 0.5;
+}
+
+.colorZone.active {
+  border-style: solid;
+  opacity: 1;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .zoneHeader {
+    top: -20px;
+    padding: 2px 6px;
+  }
+  
+  .zoneName {
+    font-size: 11px;
+    max-width: 80px;
+  }
+  
+  .nameInput {
+    font-size: 11px;
+    width: 80px;
+  }
+  
+  .zoneInfo {
+    font-size: 9px;
+    padding: 1px 4px;
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": "2025-07-27T10:11:04.674Z",
+    "eventType": "message",
+    "data": {
+      "userId": 12345,
+      "messageText": "Тестовое сообщение для логирования",
+      "messageType": "text"
+    },
+    "botId": "test-logging-bot"
+  },
+  {
+    "timestamp": "2025-07-27T10:11:04.693Z",
+    "eventType": "command",
+    "data": {
+      "userId": 12345,
+      "command": "/start",
+      "args": []
+    },
+    "botId": "test-logging-bot"
+  },
+  {
+    "timestamp": "2025-07-27T10:11:04.702Z",
+    "eventType": "action",
+    "data": {
+      "actionType": "send_message",
+      "userId": 12345,
+      "messageText": "Ответ бота",
+      "nodeId": "welcome-message"
+    },
+    "botId": "test-logging-bot"
+  },
+  {
+    "timestamp": "2025-07-27T10:11:04.734Z",
+    "eventType": "error",
+    "data": {
+      "error": "Тестовая ошибка для логирования",
+      "stack": "Error: Тестовая ошибка для логирования\n    at testLoggerClass (C:\\Users\\пользователь\\Documents\\kiro\\src\\test-logging-system.js:218:23)\n    at async main (C:\\Users\\пользователь\\Documents\\kiro\\src\\test-logging-system.js:1110:22)",
+      "context": {
+        "userId": 12345,
+        "command": "/error",
+        "nodeId": "error-handler"
+      }
+    },
+    "botId": "test-logging-bot"
+  }
+]

@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отчет интеграционного тестирования ImprovedNode</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+        .header { text-align: center; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #e5e5e5; }
+        .section { margin-bottom: 30px; padding: 20px; border: 1px solid #ddd; border-radius: 6px; }
+        .success { background-color: #d4edda; border-color: #c3e6cb; }
+        .warning { background-color: #fff3cd; border-color: #ffeaa7; }
+        .error { background-color: #f8d7da; border-color: #f5c6cb; }
+        .check-item { margin: 5px 0; padding: 5px; }
+        .check-passed { color: #155724; }
+        .check-failed { color: #721c24; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { padding: 10px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧪 Отчет интеграционного тестирования ImprovedNode</h1>
+            <p>Дата: 16.08.2025, 08:28:01</p>
+        </div>
+
+        <div class="section warning">
+            <h2>📁 Проверка файлов интеграции</h2>
+            <p><strong>Результат:</strong> 11/17 проверок прошло</p>
+            <p><strong>Успешность:</strong> 65%</p>
+        </div>
+
+        <div class="section">
+            <h2>🎯 Результаты тестирования сценариев</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Сценарий</th>
+                        <th>Статус</th>
+                        <th>Узлов обработано</th>
+                        <th>Детали</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                        <tr>
+                            <td>Минимальная конфигурация</td>
+                            <td>✅ Прошел</td>
+                            <td>2/2</td>
+                            <td>
+                                <div class="check-passed">
+                                        ✅ minimal_command (trigger-command)
+                                    </div><div class="check-passed">
+                                        ✅ minimal_message (send_message)
+                                    </div>
+                            </td>
+                        </tr>
+                    
+                        <tr>
+                            <td>Полная конфигурация</td>
+                            <td>✅ Прошел</td>
+                            <td>2/2</td>
+                            <td>
+                                <div class="check-passed">
+                                        ✅ full_command (trigger-command)
+                                    </div><div class="check-passed">
+                                        ✅ full_menu (interactive-menu)
+                                    </div>
+                            </td>
+                        </tr>
+                    
+                        <tr>
+                            <td>Некорректные данные</td>
+                            <td>✅ Прошел</td>
+                            <td>3/3</td>
+                            <td>
+                                <div class="check-passed">
+                                        ✅ broken_node_1 (send_message)
+                                    </div><div class="check-passed">
+                                        ✅ broken_node_2 (interactive-menu)
+                                    </div><div class="check-passed">
+                                        ✅ broken_node_3 (unknown)
+                                    </div>
+                            </td>
+                        </tr>
+                    
+                        <tr>
+                            <td>Специальные символы</td>
+                            <td>✅ Прошел</td>
+                            <td>3/3</td>
+                            <td>
+                                <div class="check-passed">
+                                        ✅ emoji_message (send_message)
+                                    </div><div class="check-passed">
+                                        ✅ html_message (send_message)
+                                    </div><div class="check-passed">
+                                        ✅ special_chars (text-condition)
+                                    </div>
+                            </td>
+                        </tr>
+                    
+                        <tr>
+                            <td>Большие данные</td>
+                            <td>✅ Прошел</td>
+                            <td>2/2</td>
+                            <td>
+                                <div class="check-passed">
+                                        ✅ large_menu (interactive-menu)
+                                    </div><div class="check-passed">
+                                        ✅ long_text (send_message)
+                                    </div>
+                            </td>
+                        </tr>
+                    
+                        <tr>
+                            <td>Реальные данные бота</td>
+                            <td>✅ Прошел</td>
+                            <td>5/5</td>
+                            <td>
+                                <div class="check-passed">
+                                        ✅ node_start (trigger-command)
+                                    </div><div class="check-passed">
+                                        ✅ node_welcome (send_message)
+                                    </div><div class="check-passed">
+                                        ✅ node_help (trigger-command)
+                                    </div><div class="check-passed">
+                                        ✅ node_help_text (send_message)
+                                    </div><div class="check-passed">
+                                        ✅ node_random (trigger-command)
+                                    </div>
+                            </td>
+                        </tr>
+                    
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>💡 Рекомендации</h2>
+            <ul>
+                <li>Убедитесь, что все файлы компонентов существуют и содержат необходимый код</li>
+                <li>Проверьте корректность импортов между компонентами</li>
+                <li>Протестируйте обработку некорректных данных</li>
+                <li>Убедитесь в корректной работе с реальными данными ботов</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+  

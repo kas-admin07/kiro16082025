@@ -1,0 +1,30 @@
+{
+  "commands": {
+    "bot:start": "handlers.bot_handlers.start_bot",
+    "bot:stop": "handlers.bot_handlers.stop_bot",
+    "bot:status": "handlers.bot_handlers.get_bot_status",
+    "bot:menu": "handlers.bot_handlers.show_bot_menu",
+    "template:create": "handlers.template_handlers.create_bot_template",
+    "template:load": "handlers.template_handlers.load_template",
+    "template:save": "handlers.template_handlers.save_template",
+    "template:optimize": "handlers.template_handlers.optimize_template",
+    "template:list": "handlers.template_handlers.list_templates"
+  },
+  "categories": {
+    "bot": {
+      "name": "Команды ботов",
+      "description": "Управление ботами: запуск, остановка, статус",
+      "language": "ru"
+    },
+    "template": {
+      "name": "Команды шаблонов",
+      "description": "Создание и управление шаблонами ботов",
+      "language": "ru"
+    }
+  },
+  "settings": {
+    "default_language": "ru",
+    "auto_reload": true,
+    "error_handling": "log_and_continue"
+  }
+}

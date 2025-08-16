@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест API</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .result { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+        .error { background-color: #ffebee; border-color: #f44336; }
+        .success { background-color: #e8f5e8; border-color: #4caf50; }
+        button { padding: 10px 20px; margin: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Тест API Bot Constructor</h1>
+    
+    <button onclick="testBots()">Тест /api/bots</button>
+    <button onclick="testNodes()">Тест /api/node-dictionary/configurations</button>
+    <button onclick="clearResults()">Очистить</button>
+    
+    <div id="results"></div>
+    
+    <script>
+        const resultsDiv = document.getElementById('results');
+        
+        function addResult(title, data, isError = false) {
+            const div = document.createElement('div');
+            div.className = `result ${isError ? 'error' : 'success'}`;
+            div.innerHTML = `<h3>${title}</h3><pre>${JSON.stringify(data, null, 2)}</pre>`;
+            resultsDiv.appendChild(div);
+        }
+        
+        async function testBots() {
+            try {
+                console.log('Тестируем /api/bots...');
+                const response = await fetch('/api/bots');
+                const data = await response.json();
+                addResult('GET /api/bots', { status: response.status, data });
+            } catch (error) {
+                console.error('Ошибка при тестировании /api/bots:', error);
+                addResult('GET /api/bots - ОШИБКА', { error: error.message }, true);
+            }
+        }
+        
+        async function testNodes() {
+            try {
+                console.log('Тестируем /api/node-dictionary/configurations...');
+                const response = await fetch('/api/node-dictionary/configurations');
+                const data = await response.json();
+                addResult('GET /api/node-dictionary/configurations', { status: response.status, data });
+            } catch (error) {
+                console.error('Ошибка при тестировании /api/node-dictionary/configurations:', error);
+                addResult('GET /api/node-dictionary/configurations - ОШИБКА', { error: error.message }, true);
+            }
+        }
+        
+        function clearResults() {
+            resultsDiv.innerHTML = '';
+        }
+        
+        // Автоматический тест при загрузке
+        window.onload = function() {
+            console.log('Страница загружена, запускаем автотесты...');
+            setTimeout(testBots, 1000);
+            setTimeout(testNodes, 2000);
+        };
+    </script>
+</body>
+</html>

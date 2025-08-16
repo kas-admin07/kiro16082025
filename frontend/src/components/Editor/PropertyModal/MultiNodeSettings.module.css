@@ -1,0 +1,433 @@
+/* Основной контейнер настроек мульти-узла */
+.multiNodeSettings {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Секции настроек */
+.section {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  background: #f9fafb;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Поля формы */
+.field {
+  margin-bottom: 16px;
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #3b82f6;
+}
+
+.checkboxText {
+  user-select: none;
+}
+
+.input,
+.textarea,
+.select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 60px;
+  line-height: 1.4;
+}
+
+.select {
+  cursor: pointer;
+}
+
+.description {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.4;
+  margin-top: 4px;
+}
+
+/* Кнопка добавления */
+.addButton {
+  padding: 6px 12px;
+  background: #3b82f6;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.addButton:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+.addButton:active {
+  transform: translateY(0);
+}
+
+.addButton:disabled {
+  background: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Список компонентов */
+.componentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.componentItem {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.componentHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: #f3f4f6;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.componentIcon {
+  font-size: 16px;
+}
+
+.componentType {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.removeButton {
+  padding: 4px;
+  background: none;
+  border: none;
+  color: #6b7280;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  font-size: 12px;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.removeButton:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.removeButton:disabled {
+  color: #d1d5db;
+  cursor: not-allowed;
+}
+
+/* Настройки компонента */
+.componentConfig {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.componentConfig .input,
+.componentConfig .textarea,
+.componentConfig .select {
+  font-size: 13px;
+  padding: 6px 10px;
+}
+
+/* Пустое состояние */
+.emptyState {
+  text-align: center;
+  padding: 32px 16px;
+  color: #6b7280;
+}
+
+.emptyIcon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.emptyText {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.emptySubtext {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Модальное окно добавления компонента */
+.addComponentModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+}
+
+.modalContent {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.modalTitle {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.modalButtons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.cancelButton,
+.confirmButton {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancelButton {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.cancelButton:hover {
+  background: #e5e7eb;
+}
+
+.confirmButton {
+  background: #3b82f6;
+  color: #ffffff;
+}
+
+.confirmButton:hover {
+  background: #2563eb;
+}
+
+/* Темная тема */
+@media (prefers-color-scheme: dark) {
+  .section {
+    border-color: #4b5563;
+    background: #374151;
+  }
+  
+  .sectionTitle {
+    color: #f9fafb;
+  }
+  
+  .label {
+    color: #f3f4f6;
+  }
+  
+  .input,
+  .textarea,
+  .select {
+    background: #4b5563;
+    border-color: #6b7280;
+    color: #f9fafb;
+  }
+  
+  .input:focus,
+  .textarea:focus,
+  .select:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.1);
+  }
+  
+  .description {
+    color: #d1d5db;
+  }
+  
+  .componentItem {
+    border-color: #4b5563;
+    background: #374151;
+  }
+  
+  .componentHeader {
+    background: #4b5563;
+    border-color: #6b7280;
+  }
+  
+  .componentType {
+    color: #f3f4f6;
+  }
+  
+  .removeButton {
+    color: #d1d5db;
+  }
+  
+  .removeButton:hover {
+    background: #7f1d1d;
+    color: #fca5a5;
+  }
+  
+  .emptyState {
+    color: #d1d5db;
+  }
+  
+  .modalContent {
+    background: #374151;
+  }
+  
+  .modalTitle {
+    color: #f9fafb;
+  }
+  
+  .cancelButton {
+    background: #4b5563;
+    color: #f3f4f6;
+  }
+  
+  .cancelButton:hover {
+    background: #6b7280;
+  }
+}
+
+/* Валидация */
+.inputError {
+  border-color: #dc2626 !important;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.1) !important;
+}
+
+.errorMessage {
+  font-size: 12px;
+  color: #dc2626;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.errorMessage::before {
+  content: "⚠️";
+  font-size: 10px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .multiNodeSettings {
+    gap: 16px;
+  }
+  
+  .section {
+    padding: 12px;
+  }
+  
+  .sectionHeader {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  
+  .addButton {
+    align-self: flex-start;
+  }
+  
+  .componentHeader {
+    padding: 10px;
+  }
+  
+  .componentConfig {
+    padding: 10px;
+  }
+  
+  .modalContent {
+    width: 95%;
+    padding: 16px;
+  }
+  
+  .modalButtons {
+    flex-direction: column;
+  }
+  
+  .cancelButton,
+  .confirmButton {
+    width: 100%;
+    padding: 10px 16px;
+  }
+}

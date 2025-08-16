@@ -1,0 +1,97 @@
+.layoutContainer {
+  display: flex;
+  width: 100%;
+}
+
+.contentSection {
+  flex: 1;
+  min-width: 0; /* Allows content to shrink */
+}
+
+.buttonsSection {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* Top Layout */
+.topLayout {
+  flex-direction: column;
+}
+
+.topLayout .buttonsSection {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Bottom Layout */
+.bottomLayout {
+  flex-direction: column;
+}
+
+.bottomLayout .buttonsSection {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Side Layout */
+.sideLayout {
+  flex-direction: row;
+}
+
+.sideContainer {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 12px;
+}
+
+.sideLayout .buttonsSection {
+  flex-direction: column;
+  min-width: 80px;
+  padding-left: 8px;
+  border-left: 1px solid #e5e7eb;
+}
+
+.sideLayout .contentSection {
+  flex: 1;
+}
+
+/* Button styles within layouts */
+.buttonsSection .previewButton {
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.buttonsSection .previewButton:hover {
+  background: #bfdbfe;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sideContainer {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .sideLayout .buttonsSection {
+    flex-direction: row;
+    min-width: auto;
+    padding-left: 0;
+    padding-top: 8px;
+    border-left: none;
+    border-top: 1px solid #e5e7eb;
+  }
+}

@@ -1,0 +1,387 @@
+/* Стили для Lazy компонентов и загрузчиков */
+
+/* Контейнер загрузчика */
+.loading-spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 12px;
+  margin: 1rem;
+}
+
+/* Основной спиннер */
+.loading-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+/* Иконка спиннера */
+.spinner-icon {
+  font-size: 3rem;
+  animation: bounce 2s infinite;
+}
+
+/* Текст спиннера */
+.spinner-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin-bottom: 0.5rem;
+}
+
+/* Анимация точек */
+.spinner-animation {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.spinner-animation .dot {
+  width: 8px;
+  height: 8px;
+  background-color: #667eea;
+  border-radius: 50%;
+  animation: pulse 1.4s ease-in-out infinite both;
+}
+
+.spinner-animation .dot:nth-child(1) {
+  animation-delay: -0.32s;
+}
+
+.spinner-animation .dot:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+.spinner-animation .dot:nth-child(3) {
+  animation-delay: 0;
+}
+
+/* Прогресс загрузки */
+.lazy-loading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.progress-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  min-width: 300px;
+}
+
+.progress-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  animation: rotate 2s linear infinite;
+}
+
+.progress-message {
+  font-size: 1.1rem;
+  color: #4a5568;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.progress-bar {
+  position: relative;
+  width: 100%;
+  height: 8px;
+  background-color: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+  position: relative;
+}
+
+.progress-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  animation: shimmer 2s infinite;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+/* Анимации */
+@keyframes bounce {
+  0%, 20%, 53%, 80%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  40%, 43% {
+    transform: translate3d(0, -15px, 0);
+  }
+  70% {
+    transform: translate3d(0, -7px, 0);
+  }
+  90% {
+    transform: translate3d(0, -2px, 0);
+  }
+}
+
+@keyframes pulse {
+  0%, 80%, 100% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .loading-spinner-container {
+    min-height: 150px;
+    padding: 1rem;
+    margin: 0.5rem;
+  }
+  
+  .spinner-icon {
+    font-size: 2.5rem;
+  }
+  
+  .spinner-text {
+    font-size: 1rem;
+  }
+  
+  .progress-content {
+    padding: 1.5rem;
+    min-width: 250px;
+    margin: 1rem;
+  }
+  
+  .progress-icon {
+    font-size: 2rem;
+  }
+  
+  .progress-message {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .loading-spinner-container {
+    min-height: 120px;
+    padding: 0.75rem;
+    margin: 0.25rem;
+  }
+  
+  .spinner-icon {
+    font-size: 2rem;
+  }
+  
+  .spinner-text {
+    font-size: 0.9rem;
+  }
+  
+  .progress-content {
+    padding: 1rem;
+    min-width: 200px;
+    margin: 0.5rem;
+  }
+  
+  .progress-icon {
+    font-size: 1.5rem;
+  }
+  
+  .progress-message {
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+  }
+}
+
+/* Темная тема */
+@media (prefers-color-scheme: dark) {
+  .loading-spinner-container {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+  }
+  
+  .spinner-text {
+    color: #e2e8f0;
+  }
+  
+  .progress-content {
+    background: #2d3748;
+    color: #e2e8f0;
+  }
+  
+  .progress-message {
+    color: #e2e8f0;
+  }
+  
+  .progress-text {
+    color: #e2e8f0;
+  }
+  
+  .progress-bar {
+    background-color: #4a5568;
+  }
+}
+
+/* Состояния загрузки для различных компонентов */
+.bot-editor-loading {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bot-dashboard-loading {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.bot-settings-loading {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.visual-editor-loading {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.menu-editor-loading {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.bot-tester-loading {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+}
+
+.bot-analytics-loading {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+}
+
+.template-manager-loading {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+}
+
+/* Эффекты при наведении для предзагрузки */
+.preload-trigger {
+  transition: all 0.2s ease;
+}
+
+.preload-trigger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Индикатор предзагрузки */
+.preload-indicator {
+  position: relative;
+}
+
+.preload-indicator::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 8px;
+  height: 8px;
+  background: #10b981;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.preload-indicator.preloaded::after {
+  opacity: 1;
+}
+
+/* Скелетон загрузка */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s infinite;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton-text {
+  height: 1rem;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.skeleton-text.short {
+  width: 60%;
+}
+
+.skeleton-text.medium {
+  width: 80%;
+}
+
+.skeleton-text.long {
+  width: 100%;
+}
+
+.skeleton-button {
+  height: 2.5rem;
+  width: 120px;
+  border-radius: 6px;
+}
+
+.skeleton-card {
+  height: 200px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}

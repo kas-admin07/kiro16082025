@@ -1,0 +1,116 @@
+{
+  "timestamp": "2025-08-06T04:07:08.958Z",
+  "totalTests": 11,
+  "passedTests": 6,
+  "failedTests": 5,
+  "successRate": 55,
+  "results": [
+    {
+      "name": "CanvasLogger",
+      "status": "FAILED",
+      "duration": 0,
+      "error": "Command failed: node test/canvas-logger-test.js"
+    },
+    {
+      "name": "MultiNode",
+      "status": "FAILED",
+      "duration": 0,
+      "error": "Command failed: node test/multi-node-test.js"
+    },
+    {
+      "name": "NodeRegistry",
+      "status": "FAILED",
+      "duration": 0,
+      "error": "Command failed: node test/node-registry-test.js"
+    },
+    {
+      "name": "ButtonLayout",
+      "status": "PASSED",
+      "duration": 715,
+      "error": null
+    },
+    {
+      "name": "BidirectionalEdge",
+      "status": "PASSED",
+      "duration": 1398,
+      "error": null
+    },
+    {
+      "name": "ColorZones",
+      "status": "PASSED",
+      "duration": 683,
+      "error": null
+    },
+    {
+      "name": "EdgeTypes",
+      "status": "PASSED",
+      "duration": 1536,
+      "error": null
+    },
+    {
+      "name": "EdgeLabels",
+      "status": "PASSED",
+      "duration": 577,
+      "error": null
+    },
+    {
+      "name": "ModuleIntegration",
+      "status": "PASSED",
+      "duration": 844,
+      "error": null
+    },
+    {
+      "name": "DragDrop",
+      "status": "FAILED",
+      "duration": 0,
+      "error": "Command failed: node test/drag-drop-test.js"
+    },
+    {
+      "name": "ComprehensiveModules",
+      "status": "FAILED",
+      "duration": 0,
+      "error": "Command failed: node test/comprehensive-modules-test.js"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Основные модули",
+      "tests": [
+        "CanvasLogger",
+        "MultiNode",
+        "NodeRegistry"
+      ],
+      "passed": 0,
+      "total": 3
+    },
+    {
+      "name": "UI модули",
+      "tests": [
+        "ButtonLayout",
+        "ColorZones"
+      ],
+      "passed": 2,
+      "total": 2
+    },
+    {
+      "name": "Система стрелок",
+      "tests": [
+        "BidirectionalEdge",
+        "EdgeTypes",
+        "EdgeLabels"
+      ],
+      "passed": 3,
+      "total": 3
+    },
+    {
+      "name": "Интеграция",
+      "tests": [
+        "ModuleIntegration",
+        "DragDrop",
+        "ComprehensiveModules"
+      ],
+      "passed": 1,
+      "total": 3
+    }
+  ]
+}

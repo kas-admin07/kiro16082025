@@ -1,0 +1,184 @@
+.edgeLabelContainer {
+  position: relative;
+  display: inline-block;
+}
+
+.edgeLabelContainer.editing {
+  z-index: 1002;
+}
+
+.edgeLabelContainer.editing .labelInput {
+  animation: editingGlow 2s ease-in-out infinite;
+}
+
+.labelDisplay {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #374151;
+  white-space: nowrap;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  min-width: 20px;
+  text-align: center;
+}
+
+.labelDisplay:hover {
+  background: rgba(255, 255, 255, 1);
+  border-color: #3b82f6;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.2);
+}
+
+.labelHovered {
+  background: rgba(59, 130, 246, 0.1);
+  border-color: #3b82f6;
+  color: #1d4ed8;
+}
+
+.labelEmpty {
+  background: rgba(156, 163, 175, 0.1);
+  border: 1px dashed #9ca3af;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.labelEmpty:hover {
+  background: rgba(59, 130, 246, 0.05);
+  border-color: #3b82f6;
+  color: #3b82f6;
+}
+
+.labelInput {
+  background: white;
+  border: 2px solid #3b82f6;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #374151;
+  outline: none;
+  min-width: 80px;
+  max-width: 200px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+  transition: all 0.2s ease;
+  z-index: 1002; /* Выше других элементов */
+}
+
+.labelInput:focus {
+  border-color: #1d4ed8;
+  box-shadow: 0 2px 12px rgba(29, 78, 216, 0.4);
+  transform: scale(1.02);
+}
+
+.labelInput::placeholder {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1f2937;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  white-space: nowrap;
+  margin-bottom: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1001;
+  pointer-events: none;
+}
+
+.tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 4px solid transparent;
+  border-top-color: #1f2937;
+}
+
+.editIndicator {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 16px;
+  height: 16px;
+  background: #3b82f6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  animation: editPulse 2s infinite;
+}
+
+@keyframes editPulse {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes editingGlow {
+  0%, 100% {
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+  }
+  50% {
+    box-shadow: 0 2px 12px rgba(59, 130, 246, 0.5);
+  }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .labelDisplay {
+    font-size: 11px;
+    padding: 3px 6px;
+  }
+  
+  .labelInput {
+    font-size: 11px;
+    padding: 3px 6px;
+    min-width: 60px;
+    max-width: 150px;
+  }
+  
+  .tooltip {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+}
+
+/* Высокий контраст для доступности */
+@media (prefers-contrast: high) {
+  .labelDisplay {
+    background: white;
+    border: 2px solid #000;
+    color: #000;
+  }
+  
+  .labelInput {
+    border: 3px solid #0066cc;
+  }
+  
+  .tooltip {
+    background: #000;
+    border: 1px solid #fff;
+  }
+}
